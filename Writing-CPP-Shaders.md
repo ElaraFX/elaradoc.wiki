@@ -2,10 +2,10 @@ Elara also provides a full-featured C++ interface for writing shaders. Currently
 
 To make a C++ shader compiled using Elara SDK, one must setup a DSO project as:
 
-- For MSVC, use `MBCS` as the character set.
-- For MSVC, set runtime library to `/MT`
-- Statically link to `liber.lib`
-- Include all-in-one header file `<ei_shaderx.h>`
+  - For MSVC, use `MBCS` as the character set.
+  - For MSVC, set runtime library to `/MT`
+  - Statically link to `liber.lib`
+  - Include all-in-one header file `<ei_shaderx.h>`
 
 - [Camera Node](Camera-Node)
 - [Light Filter](Light-Filter)
