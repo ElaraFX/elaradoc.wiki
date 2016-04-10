@@ -12,6 +12,6 @@ ei_db_end(tag);
 
 The real content is only promised to be valid in the scope of `ei_db_access`/`ei_db_end` pair. Outside the scope, a data can be invalid. Elara will execute the corresponding job to generate the data either for the first time the data is accessed, or for the time the data was flushed out of the cache for memory re-use. `ei_db_access` and `ei_db_end` must be used in pair, forgetting to call ei_db_end will cause Elara unable to re-use memory of data items when available memory amount is low.
 
-The `ei_db_access` API only returns void pointer type. Users should cast the return value to the desired type. If you don’t know the data type of a tag, you can use `ei_db_type` API to get the data type by tag. All built-in data types are defined in <ei_core.h> and <ei_common.h>.
+The `ei_db_access` API only returns void pointer type. Users should cast the return value to the desired type. If you don’t know the data type of a tag, you can use `ei_db_type` API to get the data type by tag. All built-in data types are defined in `<ei_core.h>` and `<ei_common.h>`.
 
 The get the current size of a data item in bytes, you can use `ei_db_size` API.
