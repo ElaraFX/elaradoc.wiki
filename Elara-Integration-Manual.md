@@ -1,1 +1,2 @@
-# Elara Integration Manual
+[[Introduction]]
+
