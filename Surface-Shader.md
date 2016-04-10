@@ -26,8 +26,7 @@ closure color holdout_background() BUILTIN;|Output the environment background, a
 closure color diffuse(normal N) BUILTIN;|Lambertian diffuse BRDF.
 closure color oren_nayar(normal N, float sigma) BUILTIN;|Oren-Nayar diffuse BRDF. If sigma is zero, it’s perfectly lambertian. Values greater than zero make the surface look flatter. See “Generalization of Lambert’s reflectance model”, M. Oren and S. K. Nayar, SIGGRAPH 1994.
 closure color translucent (normal N) BUILTIN;|Lambertian diffuse BTDF. This forms a lambertian lobe which points to the negative hemisphere regarding surface normal.
-closure color phong(normal N, float exponent) BUILTIN;|Phong BRDF. Greater exponent value makes the reflection sharper.
-See “Illumination for computer generated pictures”, B. T. Phong, Communications of ACM 18 (1975).
+closure color phong(normal N, float exponent) BUILTIN;|Phong BRDF. Greater exponent value makes the reflection sharper. See “Illumination for computer generated pictures”, B. T. Phong, Communications of ACM 18 (1975).
 closure color blinn(normal N, float exponent) BUILTIN;|Blinn microfacet BRDF. Greater exponent value makes the reflection sharper.
 closure color blinnphong(normal N, float exponent) BUILTIN;|Blinn-Phong BRDF. Greater exponent value makes the reflection sharper. See “Models of light reflection for computer synthesized pictures”, J. F. Blinn, Proc. 4th annual conference on computer graphics and interactive techniques 1977.
 closure color ward(normal N, vector T, float ax, float ay) BUILTIN;|Ward anisotropic BRDF. T is the tangent vector. Smaller ax makes the reflection sharper along tangent direction, while smaller ay makes the reflection shaper along bi-normal direction. See “Measuring and Modeling Anisotropic Reflection”, G. J. Ward, SIGGRAPH 1992. With improvements from “Notes on the Ward BRDF”, B. Walter, Cornell University Technical report PCG-05-06.
