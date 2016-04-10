@@ -10,7 +10,7 @@ The bin folder contains binary files and configuration files of Elara executable
 
 - er
 
-This is the command line tool of Elara executable. One can render an ESS file into image files directly using this tool. We will introduce the commands that can be used with this tool when we describe ESS format.
+  This is the command line tool of Elara executable. One can render an ESS file into image files directly using this tool. We will introduce the commands that can be used with this tool when we describe ESS format.
 
 - oslc
 
