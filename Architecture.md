@@ -5,7 +5,7 @@ The lowest layer of Elara is the platform abstraction layer. This layer encapsul
 Layer|Modules
 ---|---
 Layer 5|ESS Parser
-Layer 4|ESS Style APIs|C++ Shading System|OSL Shading System
+Layer 4|ESS Style APIs, C++ Shading System, OSL Shading System
 Layer 3|Node System
-Layer 2|Plug-in System|Dataflow Architecture
+Layer 2|Plug-in System, Dataflow Architecture
 Layer 1|Platform Abstraction Layer
