@@ -1,6 +1,6 @@
 Elara is a physically-based renderer specifically designed for the demanding requirements of high-end design visualization and film production rendering.
 
-![](AI37_02.png)
+![](./AI37_02.png)
 
 The core task of Elara is to solve the [rendering equation](https://en.wikipedia.org/wiki/Rendering_equation) efficiently. Elara supports simulating all types of light transfers in geometric optics, including diffuse inter-reflections (referred as global illumination in some systems), perfectly specular reflections/refractions, glossy reflections/refractions, sub-surface scattering, isotropic/anisotropic volume scattering and their combinations.
 
