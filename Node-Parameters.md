@@ -28,3 +28,5 @@ ref "name" "string"|Assign node reference by name
 index "name" number|Assign unsigned integer value (32-bit)
 bool "name" on/off|Assign Boolean value
 matrix "name" m00 m01 m02 m03 m10 m11 m12 m13 m20 m21 m22 m23 m30 m31 m32 m33|Assign matrix value
+
+The only special thing worth mentioning is that "ref" operator references another node by name and sets it as the value of current parameter.
