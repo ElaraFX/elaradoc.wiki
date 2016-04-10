@@ -30,7 +30,7 @@ int[]|Array of signed integers (32-bit for each element)
 scalar[]|Array of scalars (32-bit floating point number for each element)
 color[]|Array of colors in RGB space
 vector[]|Array of 3D vectors
-point[]||Array of 3D points, the same as `vector[]`, only differs in syntax
+point[]|Array of 3D points, the same as `vector[]`, only differs in syntax
 vector2[]|Array of 2D vectors
 vector4[]|Array of 4D vectors
 cvector[]|Array of compressed 3D unit vectors
