@@ -1,0 +1,26 @@
+A direct light simulates an infinitely far away light source. In this case, all incoming directions of radiance is the same. However, the direct light in Elara did have an origin. All light rays start from a plane which contains the origin, and the normal of the plane is the light direction. The origin is at (0, 0, 0) in light space. The illuminating direction is (0, 0, -1) in light space.
+
+The node type name of direct light is “directlight”, it supports node parameters as below:
+
+```
+scalar “deltacone”
+scalar “spread”
+enum “face”
+scalar ‘hardness”
+```
+
+The deltacone parameter is the delta of maximum illuminating radius and hotspot radius in light space.
+
+The spread parameter is the maximum illuminating radius in light space.
+
+The face parameter supports the following values:
+
+```
+“front”
+“back”
+“both”
+```
+
+When the value is front, the light only illuminates the side along the light direction. When the value is back, the light only illuminates the other side opposite to the light direction. When the value is both, both sides will be illuminated.
+
+The hardness parameter is used to simulate natural sun. It’s the cosine of the half angle of the cone sustained by the sun disk. Smaller value generates softer shadows. The default value is 1, which generates hard shadows.
