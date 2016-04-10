@@ -35,8 +35,7 @@ closure color microfacet_ggx_refraction(normal N, float alpha, float eta) BUILTI
 closure color microfacet_beckmann(normal N, float alpha, float eta) BUILTIN;|Microfacet Beckmann reflectance model.
 Greater alpha value makes the reflection sharper. See “Geometrical shadowing of a random rough surface”, B. Smith, IEEE Trans. On Antennas and Propagation 15 (1967).
 closure color microfacet_beckmann_refraction(normal N, float alpha, float eta) BUILTIN;|Microfacet Beckmann refraction model. Greater alpha value makes the refraction sharper. See “Geometrical shadowing of a random rough surface”, B. Smith, IEEE Trans. On Antennas and Propagation 15 (1967).
-closure color reflection(normal N) BUILTIN;
-closure color reflection(normal N, float eta) BUILTIN;|Perfectly specular reflection model. The variant with eta parameter can be used to add Fresnel effect to reflection. eta is the index of refraction.
+closure color reflection(normal N) BUILTIN; closure color reflection(normal N, float eta) BUILTIN;|Perfectly specular reflection model. The variant with eta parameter can be used to add Fresnel effect to reflection. eta is the index of refraction.
 closure color refraction(normal N, float eta) BUILTIN;|Perfectly specular refraction model. eta is the index of refraction.
 closure color transparent() BUILTIN;|Transparent component.
 closure color bssrdf_cubic(normal N, color scale) BUILTIN;|BSSRDF with cubic profile.
