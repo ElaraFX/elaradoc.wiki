@@ -19,3 +19,5 @@ object|Geometry object node
 osl_node|For internal use
 osl_shadergroup|OSL shader group
 cpp_shader|For internal use
+
+These are actually the categories of node types. For instance, node descriptions of polygon object, hair object, and particle object all have the same category “object”.
