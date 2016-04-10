@@ -14,6 +14,8 @@ er ESS_tutorials/tutorial_1_rendering_a_box/box_scene.ess
 
 As specified in the ESS file, the rendered image will be saved at `D:/box_scene.0001.png`, and it looks like this:
 
+![](rendering_a_box.png)
+
 It’s usually a good idea not to keep compiled OSO files in the folder that `er` executable resides in. To do that, we can explicitly specify an output filename when compiling:
 
 ```
