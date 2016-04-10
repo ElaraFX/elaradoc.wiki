@@ -2,6 +2,7 @@ In imager shader, global variables are being supported as described in the table
 
 
 Variable|Defined|Description
+---|---
 point P|No|Currently always zero.
 vector I|Yes|In camera space. The original ray direction before applying lens shader.
 normal N|No|Currently always zero.
