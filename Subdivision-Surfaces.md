@@ -16,7 +16,7 @@ The subdiv_scheme parameter supports the following values:
 “bilinear”
 ```
 
-The auto is the default, it determines which subdivision scheme to use by checking all face counts. If all faces are triangles, it uses Loop  scheme; otherwise, it uses Catmull-Clark  scheme.
+The auto is the default, it determines which subdivision scheme to use by checking all face counts. If all faces are triangles, it uses [Loop](https://en.wikipedia.org/wiki/Loop_subdivision_surface) scheme; otherwise, it uses [Catmull-Clark](https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface) scheme.
 
 The catmark mode uses Catmull-Clark subdivision scheme. The loop mode uses Loop subdivision scheme. And the bilinear mode uses Bilinear subdivision scheme.
 
