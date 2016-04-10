@@ -10,7 +10,7 @@ approx|Geometry approximation settings
 instance|Instance node for geometry object, light, and camera
 instgroup|Instance group node
 options|Render options node
-outvar|Output variable
+outvar|Output variable node
 output|Output node
 camera|Camera node
 material|Material node
