@@ -10,7 +10,7 @@ Layer 3|Node System
 Layer 2|Plug-in System, Dataflow Architecture
 Layer 1|Platform Abstraction Layer
 
-Based on the platform abstraction layer, there is a fundamental layer called plug-in system. Plug-in system enables Elara to dynamically load DSO (> DLL on Windows; SO on Linux) modules written in C++. A single DSO can contain multiple plug-ins. This layer is currently only used to load procedurals or to run light filters.
+Based on the platform abstraction layer, there is a fundamental layer called plug-in system. Plug-in system enables Elara to dynamically load DSO (**DLL** on Windows; **SO** on Linux) modules written in C++. A single DSO can contain multiple plug-ins. This layer is currently only used to load procedurals or to run light filters.
 
 On top of the platform abstraction layer, there is another fundamental layer called dataflow. The dataflow architecture manages all data items and jobs for all layers above it.
 
