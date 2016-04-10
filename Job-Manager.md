@@ -7,6 +7,8 @@ The job manager is built on a few concepts:
   - The work of a pass can be split into multiple jobs. Each job can run in a separate thread, thus jobs must be independent of each other. Elara maintains a global job queue, and all worker threads get their jobs from this queue. Typically, rendering an image bucket is mapped to a job in job manager.
   - A task is also a part of full work, but comparing to job, it’s of finer granularity, and can have dependencies on other tasks. A job can schedule tasks to finish its work. A task can also dynamically schedule new tasks in its execution. Using the task scheduler, one can dynamically create a task dependency graph, and evaluate it. In the example below, task C can dynamically schedule task A and task B during its run, and resume running after task A and task B finished their work.
 
+![](task_dependency.png)
+
 - [Customize Process](Customize-Process)
 - [Prepare and Cleanup Render](Prepare-and-Cleanup-Render)
 - [Register User Thread](Register-User-Thread)
