@@ -1,3 +1,3 @@
-[Introduction](Introduction)
-[Architecture](Architecture)
+- [Introduction](Introduction)
+- [Architecture](Architecture)
 
