@@ -2,7 +2,7 @@ Node system is designed to be a set of context-free APIs. Users need to keep tra
 
 Using node system APIs is an advanced way to integrate Elara, but a simplified set of APIs called 
 
-[ESS Style APIs](ESS-Style-APIs)
+- [ESS Style APIs](ESS-Style-APIs)
 
 is also provided for easier integration.
 
