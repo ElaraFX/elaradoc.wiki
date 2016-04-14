@@ -26,4 +26,4 @@ eiDataAccessor<eiNode> pNode(tag);
 
 ```
 
-`ei_db_end' will be automatically called when the `eiDataAccessor` object is destructed.
+`ei_db_end` will be automatically called when the `eiDataAccessor` object is destructed.
