@@ -1,24 +1,23 @@
 Once you installed Elara SDK, the installation folder should contain the following folders:
 
 - bin
-- doc
 - include
 - lib
 - shaders
 
-The bin folder contains binary files and configuration files of Elara executables and DSOs:
+The bin folder contains binary files of Elara executables and DSOs:
 
 - er
 
-  This is the command line tool of Elara executable. One can render an ESS file into image files directly using this tool. We will introduce the commands that can be used with this tool when we describe ESS format.
+  This is the command line tool of Elara executable. One can render an ESS file for display or into image files directly using this tool. We will introduce the commands that can be used with this tool when we describe ESS format.
 
 - oslc
 
-  This is the command line executable of OSL compiler. Please refer to OSL specification for its usages.
+  This is the command line executable of OSL compiler. It compiles OSL source files (with .osl extension) into OSO target files (with .oso extension). The OSL runtime will load OSO files to execute. Please refer to OSL specification for detailed usages of oslc.
 
 - oslinfo
 
-  This is the command line tool for querying information of a compiled OSL object (with .oso extension). Please refer to OSL specification for its usages.
+  This is the command line tool for querying information of compiled OSO files. Please refer to OSL specification for its usages.
 
 - liber
 
@@ -26,9 +25,7 @@ The bin folder contains binary files and configuration files of Elara executable
 
 - liber_shader
 
-  This is the DSO of Elara built-in C++ shader library. We will introduce built-in shaders in this library when we describe writing C++ procedurals or light filters.
-
-The doc folder contains documentation including this manual, as well as source code files for tutorials.
+  This is the DSO of Elara built-in C++ shader library. We will introduce built-in shaders in this library when we describe writing C++ shaders.
 
 The include folder contains C++ header files of Elara SDK, and C++ header files of the OSL version which Elara links to. All declarations of Elara APIs reside in these files. You need to include these files to access Elara functionalities.
 
@@ -52,4 +49,4 @@ The lib folder contains object file libraries for static linking to Elara librar
 
 The shader folder contains all built-in OSL shaders released with Elara SDK. We will introduce some important shaders in there when we describe Elara nodes. Other shaders not covered in this manual are provided for reference.
 
-Most of the times, you only need linking to liber when integrating Elara into your applications, or writing C++ procedurals or light filters. However, for different tasks, you need to include different C++ header files. Specifically, when you want to create a scene and render with Elara, you only need to include the all-in-one header `<ei.h>`; however, when you want to write procedurals or light filters, you only need to include `<ei_shaderx.h>`.
+Most of the times, you only need linking to liber when integrating Elara into your applications, or writing C++ shaders. However, for different tasks, you need to include different C++ header files. Specifically, when you want to create a scene and render with Elara, you only need to include the all-in-one header `<ei.h>`; however, when you want to write geometry procedurals, camera nodes, or light filters, you only need to include `<ei_shaderx.h>`.
