@@ -10,10 +10,14 @@ Sometimes, users may want to ignore the outputs specified in the ESS file, and s
 er file.ess -output color color on on on test.png
 ```
 
+The first 'color' argument refers to the default color frame buffer, you can also specify any other AOV name here. The second 'color' argument specifies the data type of the corresponding frame buffer, it can either be 'color' (frame buffer with RGB color channels) or 'scalar' (single channel frame buffer) currently.
+
+The first 'on' argument specifies if we want to use filtering for this output. The second 'on' parameter specifies if we want to apply global display gamma for this output. The third 'on' parameter specifies if we want to apply global tone mapping for this output.
+
 One can also output multiples image in one render. For example, to output default color frame buffer and opacity frame buffer, one can use:
 
 ```
-er file.ess -output color color on on on test.png -output opacity color on on on test_alpha.png
+er file.ess -output color color on on on test.png -output opacity color color on on on test_alpha.png
 ```
 
 Note that once an `-output` statement is used, all outputs in the ESS file will be ignored.
