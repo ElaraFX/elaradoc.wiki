@@ -28,4 +28,4 @@ Elara is not a hybrid renderer. It uses pure ray tracing algorithm for image syn
 
 Elara computes both direct illumination and indirect illumination based on physically-based [BSDF](https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function)s, [BSSRDF](https://en.wikipedia.org/wiki/Bssrdf)s, and phase functions (phase function describes the angular distribution of light scattered from a specific incident ray, and is often used in rendering volumetric effects).
 
-Elara uses a unified [Randomized Quasi-Monte Carlo]() sampling method for all samplings throughout the entire system, including both direct illumination sampling and indirect illumination sampling of BSDFs, BSSRDFs, and volumes.
+Elara uses a unified Randomized Quasi-Monte Carlo sampling method for all samplings throughout the entire system, including both direct illumination sampling and indirect illumination sampling of BSDFs, BSSRDFs, and volumes.
