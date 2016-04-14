@@ -12,7 +12,7 @@ To print the names of all node supported by Elara, use:
 er -nodes
 ```
 
-To print all supported parameters of a specific node named `instance`, use:
+To print all supported parameters of node in type `instance`, use:
 
 ```
 er -info instance
