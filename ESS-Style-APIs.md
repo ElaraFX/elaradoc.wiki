@@ -1,0 +1,1 @@
+Elara provides a set of easy to use APIs called ESS style APIs. This set of APIs is a high-level encapsulation of node system APIs. It resembles the syntax of ESS format. So if users are familiar with ESS format, it’s straightforward to port their ESS into ESS style API calls, which provide better performance.
