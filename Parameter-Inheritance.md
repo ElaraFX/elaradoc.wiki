@@ -1,4 +1,4 @@
-Using instance and instance group together, we can construct complex scene DAG . One node can own multiple child nodes, and these child nodes can recursively own more child nodes. When pre-processing the scene, Elara tries to traverse all possible paths in the scene DAG from a root node specified by render command. Each path becomes a flatten instance in the internal ray-traceable scene. In such a path, when a parent node defined any of the parameters below:
+Using instance and instance group together, we can construct complex scene [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph). One node can own multiple child nodes, and these child nodes can recursively own more child nodes. When pre-processing the scene, Elara tries to traverse all possible paths in the scene DAG from a root node specified by render command. Each path becomes a flatten instance in the internal ray-traceable scene. In such a path, when a parent node defined any of the parameters below:
 
 ```
 bool “visible”
