@@ -8,7 +8,7 @@ The lowest layer of Elara is the **platform abstraction layer**. This layer enca
 
 Based on the platform abstraction layer, there is a fundamental layer called **plug-in system**. Plug-in system enables Elara to dynamically load DSO (**dll** on Windows; **so** on Linux) modules written in C++. A single DSO can contain multiple plug-ins. This layer is currently used to load/evaluate custom geometry procedurals, camera nodes, and light filters.
 
-On top of the platform abstraction layer, there is another fundamental layer called **dataflow**. The dataflow architecture manages all data items and jobs for all layers above it.
+On top of the platform abstraction layer, there is another fundamental layer called **dataflow architecture**. The dataflow architecture manages all data items and jobs for all layers above it.
 
 Elara does not follow a predefined execution order. In contrast, it’s driven by the dataflow architecture which dynamically executes jobs and tasks, and generates data. For instance, Elara does not tessellate all scene geometry before actual rendering starts. Instead it only creates tessellation jobs during scene pre-processing, and at the first time a ray intersects with the pre-defined bounding box of a tessellation, Elara executes the tessellation job to do the actual tessellation. Thus, Elara does not waste time tessellating geometry which cannot affect the final images.
 
