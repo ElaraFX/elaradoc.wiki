@@ -1,36 +1,30 @@
 Elara supports overriding parameters in the ESS file using command line arguments.
 
-An override statement starts with a command name prefixed with “-“, followed by a list of arguments separated by space.
+An override statement starts with a command name prefixed with `-`, followed by a list of arguments separated by space.
 
 A command line can contain multiple override statements.
 
-Sometimes, users may want to ignore the outputs specified in the ESS file, and specify some outputs temporarily. To output default color frame buffer to test.png, one can use:
+Sometimes, users may want to ignore the outputs specified in the ESS file, and specify some outputs temporarily. To output default color frame buffer to `test.png`, one can use:
 
 ```
-er file.ess -output color color on test.png
-```
-
-Optionally, one can specify if gamma value should be applied to the output image using:
-
-```
-er file.ess -output color color on on test.png
+er file.ess -output color color on on on test.png
 ```
 
 One can also output multiples image in one render. For example, to output default color frame buffer and opacity frame buffer, one can use:
 
 ```
-er file.ess -output color color on test.png -output opacity color on test_alpha.png
+er file.ess -output color color on on on test.png -output opacity color on on on test_alpha.png
 ```
 
-Note that once any -output statement is used, all outputs in the ESS file will be ignored.
+Note that once an `-output` statement is used, all outputs in the ESS file will be ignored.
 
-To render a specific window on the image, one can override the window parameters of global options node using:
+To render a specific window (render region) on the image, one can override the window parameters of global options node using:
 
 ```
-er file.ess –output color color on test.png -window 200 240 300 350
+er file.ess –output color color on on on test.png -window 200 240 300 350
 ```
 
-The arguments are xmin, xmax, ymin, and ymax respectively.
+The arguments are `xmin`, `xmax`, `ymin`, and `ymax` respectively.
 
 To override current verbosity level, one can use:
 
@@ -49,3 +43,5 @@ To override the bucket size, one can use:
 ```
 -bucket_size size
 ```
+
+However, it's usually not recommended to change bucket size since it's better automatically determined by the renderer for optimal performance.
