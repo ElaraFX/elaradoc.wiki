@@ -2,7 +2,7 @@ Elara has a layered architecture. Each higher layer depends on a lower layer, wh
 
 The lowest layer of Elara is the platform abstraction layer. This layer encapsulates all platform dependent functionalities into a set of unified APIs. Any platform which can fully implement this layer should be able to run Elara. This design makes Elara very portable, as currently it can run on Windows and Linux operating systems.
 
-> Note that Elara only supports 64-bit systems currently, 32-bit systems are considered inefficient and out-of-date.
+> **Note** Elara only supports 64-bit systems currently, 32-bit systems are considered inefficient and out-of-date.
 
 ![](layer_architecture.png)
 
