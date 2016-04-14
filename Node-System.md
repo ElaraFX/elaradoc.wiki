@@ -1,8 +1,10 @@
 Node system is designed to be a set of context-free APIs. Users need to keep track of the current node which they are editing on their own. This design makes the APIs very flexible, because users can edit multiple nodes simultaneously. However, this did introduce some burdens for tracking current nodes.
 
-Using node system APIs is an advanced way to integrate Elara, but a simplified set of APIs called [ESS Style APIs](ESS-Style-APIs) is also provided for easier integration.
+Using node system APIs is an advanced way to integrate Elara, but a simplified set of APIs called 
 
 [ESS Style APIs](ESS-Style-APIs)
+
+is also provided for easier integration.
 
 Most node system APIs are in the header `<ei_nodesys.h>`.
 
