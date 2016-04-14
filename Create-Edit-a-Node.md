@@ -16,4 +16,6 @@ This creates a polygon object named “MyNode”. Elara will create the node if 
 
 Be careful that `ei_node_set_desc` will change the pointer of the node, so we need to pass the pointer to the node pointer for the first argument of `ei_node_set_desc`.
 
+> **Note** `ei_node_set_desc` API is moved from public SDK to internal SDK, and may be removed in future release. It's recommended to use [ESS Style APIs](ESS-Style-APIs) for creating/editing nodes now.
+
 Any editing to the node must be within the pair of `ei_edit_node` and `ei_end_edit_node`.
