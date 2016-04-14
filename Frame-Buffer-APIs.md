@@ -47,7 +47,7 @@ for (eiInt j = 0; j < bucket_height; ++j)
 		ei_framebuffer_cache_get_final(&colorFrameBufferCache, i, j, &color);
 
 		// TODO: Update display at pixel location (job->left + i, job->top + j)
-}
+	}
 }
 
 ei_framebuffer_cache_exit(&colorFrameBufferCache);
