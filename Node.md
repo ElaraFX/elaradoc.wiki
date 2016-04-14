@@ -1,1 +1,1 @@
-A node is an instance of a node description. It always contains the parameters that the node description has. However, users can declare their own user parameters for a node. For geometric objects, these user parameters are usually called primitive variables.
+A node is an instance of a node description. It always contains the parameters that the node description has. However, users can declare their own user parameters for a node. For geometric objects, these user parameters are usually called **primitive variables** (or **user data** in some other systems).
