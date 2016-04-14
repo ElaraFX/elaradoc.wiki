@@ -21,7 +21,7 @@ The SDK also provides an easier way to access data using C++. For example, the C
 ```
 eiDataAccessor<eiNode> pNode(tag);
 
-// * Access members of the data pointer via pNode->...
+// * Access members of the data via pNode->...
 // * Access raw data using pNode.get()
 
 ```
