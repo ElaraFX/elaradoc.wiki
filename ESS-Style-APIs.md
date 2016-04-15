@@ -4,6 +4,6 @@ A code sample in C++ using ESS style APIs is provided here:
 
 [API Tutorial 1: Rendering Subdivision Surfaces](https://github.com/ElaraFX/elaradoc/tree/master/API_tutorials/tutorial_1_rendering_subdivision_surfaces)
 
-It's a direct translation of the ESS sample file:
+It's a direct translation of the ESS sample:
 
 [ESS Tutorial 7: Rendering Subdivision Surfaces](https://github.com/ElaraFX/elaradoc/tree/master/ESS_tutorials/tutorial_7_rendering_subdivision_surfaces)
