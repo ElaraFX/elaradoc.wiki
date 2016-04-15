@@ -1,4 +1,6 @@
-In this section, we will go through some basic tutorials on using ESS format. The source code files for the tutorials are provided with this manual in the `ESS_tutorials` folder.
+In this section, we will go through some basic tutorials on using ESS format. The source code files for the tutorials are in the folder below:
+
+[ESS Tutorials](https://github.com/ElaraFX/elaradoc/tree/master/ESS_tutorials)
 
 - [Tutorial 1: Rendering a box](Tutorial-1-Rendering-a-box)
 - [Tutorial 2: General polygon box](Tutorial-2-General-polygon-box)
