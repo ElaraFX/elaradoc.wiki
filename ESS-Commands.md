@@ -32,5 +32,5 @@ parse2 "filename"
 
 This makes assembling a large scene with many small ESS files possible. For a more advanced way of assembling a complex scene using procedurals, refer to the chapter on writing C++ procedurals.
 
-> **Note** The parse2 means the parser for ESS 2.0 format. Support for the legacy ESS 1.0 format is removed from current version of the SDK.
+> **Note** The parse2 means using the parser for ESS 2.0 format. Support for the legacy ESS 1.0 format is removed from current version of the SDK.
 
