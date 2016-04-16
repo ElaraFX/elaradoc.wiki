@@ -145,6 +145,10 @@ The `GI_cache_mode` parameter supports the following values:
 
 The `rebuild` mode will run GI cache generation passes to re-build the GI cache, and use this new GI cache to render the beauty image pass, then it will delete the GI cache after rendering. The `build only` mode will only run GI cache generation passes to build a new GI cache, and it will not delete this cache after rendering. The `reuse` mode will use the GI cache in current memory to render the beauty image pass directly, the GI cache will not be deleted after rendering.
 
+When the `GI_cache_no_leak` parameter is on, Elara will use an algorithm to reduce light leaking. This generally will improve the lighting accuracy at little computation cost, so it's on by default.
+
+Usually users don't need to change the `GI_cache_light_cutoff` parameter. It's only required to decrease this value it when there are visible errors in lighting effects.
+
 The `accel_mode` parameter selects which acceleration structure to use, it can be:
 
 ```
@@ -155,3 +159,6 @@ The `accel_mode` parameter selects which acceleration structure to use, it can b
 Comparing to the `large` mode, the `regular` mode uses about 2 times more memory, but it’s about 1.5 times faster to render. When it fits into the physical memory, we recommend using `regular` mode for faster rendering. When the scene is too complex as in many film productions, we recommend using `large` mode to be more memory efficient.
 
 For physically based rendering, it’s very important to **always** use linear workflow. Because without a properly configured linear workflow, the inverse square decay nature of physically based rendering will make the lights fall off too fast, and result in radical changes of brightness in the final image. So, it’s generally a good idea to always set `display_gamma` parameter to some value around 2.2, and enable `use_gamma` for output variables. Also, to setup a complete linear workflow, the input colors must be inversely gamma corrected, to transform pixels into linear space for physically based lighting calculations. Failing to correctly inversely gamma correct the input colors will cause "washout" problems on color saturation in the final image. The `texture_gamma` value will not be applied by the system, shader writers are responsible for getting this value and applying inverse gamma correction to textures they are reading. The `shader_gamma` value will be used to inversely gamma correct all shader input color parameters by the system. And the `light_gamma` value will be used to inversely gamma correct all color parameters of lights by the system.
+
+When `random_lights` parameter is 0, Elara will sample all lights. When `random_lights` is bigger than 0, Elara will sample this number of lights randomly for each shading point. Elara uses an importance sampling technique to assign more samples to lights which contribute more energy to current shading point. When there are too many lights in the scene, setting this parameter can reduce the rendering time dramatically.
+
