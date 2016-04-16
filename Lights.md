@@ -34,5 +34,6 @@ All light sources in Elara uses physical attenuation as in the real world. Light
 - [Cylinder Light](Cylinder-Light)
 - [Sky Light](Sky-Light)
 - [Portal Light](Portal-Light)
-- [Decay Filter](Decay-Filter)
-- [Photometric Filter](Photometric-Filter)
+- Built-in Light Filters
+  - [Decay Filter](Decay-Filter)
+  - [Photometric Filter](Photometric-Filter)
