@@ -54,13 +54,13 @@ scalar "exposure_saturation"
 scalar "exposure_whitepoint"
 ```
 
-The min_samples parameter controls the initial sampling density, while the max_samples parameter controls the final sampling density. When sample value N is less than 0, Elara uses 1 sample for each (2^(-N))^2 pixels. When N is 0, Elara uses 1 sample per pixel. When N is larger than 0, Elara will computes the maximum M which satisifies M*M <= N, then it uses M*M samples per pixel.
+The `min_samples` parameter controls the initial sampling density, while the `max_samples` parameter controls the final sampling density. When sample value N is less than 0, Elara uses 1 sample for each (2^(-N))^2 pixels. When N is 0, Elara uses 1 sample per pixel. When N is larger than 0, Elara will computes the maximum M which satisifies M*M <= N, then it uses M*M samples per pixel.
 
-The progressive parameter is used to toggle progressive rendering. When progressive rendering is enabled, Elara will compute the image with multiple passes. Each pass will update the entire image and improve the image quality progressively. Elara will use an initial sampling density specified by min_samples to for the first pass, and keep on refining the image quality until the sampling density reached the value specified by max_samples. Using progressive rendering, users can preview the entire image instantly without waiting the final rendering to complete. When progressive rendering is disabled, Elara renders the final image with a single pass in a quality specified by max_samples.
+The `progressive` parameter is used to toggle progressive rendering. When progressive rendering is enabled, Elara will compute the image with multiple passes. Each pass will update the entire image and improve the image quality progressively. Elara will use an initial sampling density specified by `min_samples` to for the first pass, and keep on refining the image quality until the sampling density reached the value specified by `max_samples`. Using progressive rendering, users can preview the entire image instantly without waiting the final rendering to complete. When progressive rendering is disabled, Elara renders the final image with a single pass in a quality specified by `max_samples`.
 
-The bucket_size parameter specifies the side length of a bucket in pixel unit. During rendering, Elara will split the entire image into multiple buckets, which can be computed on parallel. Since two adjacent buckets can be computed on parallel, and image filtering kernel can cross the bucket boundary, the overlapped pixels may be repeatedly computed. So in general, bigger bucket size can result in less duplicated samples, but the load balance of parallelism can be worse. In contrast, smaller bucket size results in more duplicated samples, but the load balance can be better.
+The `bucket_size` parameter specifies the side length of a bucket in pixel unit. During rendering, Elara will split the entire image into multiple buckets, which can be computed on parallel. Since two adjacent buckets can be computed on parallel, and image filtering kernel can cross the bucket boundary, the overlapped pixels may be repeatedly computed. So in general, bigger bucket size can result in less duplicated samples, but the load balance of parallelism can be worse. In contrast, smaller bucket size results in more duplicated samples, but the load balance can be better.
 
-The filter parameter specifies the type of image reconstruction filter, which supports:
+The `filter` parameter specifies the type of image reconstruction filter, which supports:
 
 ```
 "box"
@@ -70,7 +70,7 @@ The filter parameter specifies the type of image reconstruction filter, which su
 "sinc"
 ```
 
-The filter_size parameter specifies the width of filtering kernel in pixel unit.
+The `filter_size` parameter specifies the width of filtering kernel in pixel unit.
 
 The approx parameter should reference an approximation node, which will be used as the global approximation setting. Instances can override this global approximation setting by specifying their own approximation nodes.
 
