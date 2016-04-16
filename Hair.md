@@ -18,7 +18,7 @@ The `basis` parameter supports the following values:
 "catmull-rom"
 ```
 
-When `basis` is `linear`, each curve segment is a straight line containing 2 vertices. When `basis` is `quadratic`, each curve segment is a quadratic Bezier curve containing 3 vertices. When `basis` is `cubic`, each curve segment is a cubic Bezier curve containing 4 vertices. When basis is `catmull-rom`, the whole curve is a [Catmull-Rom spline](catmull-rom-spline).
+When `basis` is `linear`, each curve segment is a straight line containing 2 vertices. When `basis` is `quadratic`, each curve segment is a quadratic Bezier curve containing 3 vertices. When `basis` is `cubic`, each curve segment is a cubic Bezier curve containing 4 vertices. When basis is `catmull-rom`, the whole curve is a [Catmull-Rom spline](https://en.wikipedia.org/wiki/Centripetal_Catmull%E2%80%93Rom_spline).
 
 > **Note** By definition, for Catmull-Rom splines, it's required to replicate the first vertex and the last vertex.
 
