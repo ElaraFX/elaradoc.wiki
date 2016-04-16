@@ -1,47 +1,57 @@
 The options node controls the global rendering options.
 
-The node type name of options is “options”, it supports node parameters as below:
+The node type name of options is "options", it supports node parameters as below:
 
 ```
-int “min_samples”
-int “max_samples”
-bool “progressive”
-int “bucket_size”
-enum “filter”
-scalar “filter_size”
-ref “approx”
-scalar “max_displace”
-bool “motion”
-int “diffuse_samples”
-int “sss_samples”
-int “volume_indirect_samples”
-int “diffuse_depth”
-int “sum_depth”
-bool “shadow”
-bool “caustic”
-scalar “bias”
-scalar “step_size”
-bool “lens”
-bool “volume”
-bool “geometry”
-bool “displace”
-bool “imager”
-bool “texture”
-ref “dicing_camera”
-bool “use_clamp”
-scalar “clamp_value”
-scalar “light_cutoff”
-enum “engine”
-enum “accel_mode”
-scalar “GI_cache_density”
-int “GI_cache_passes”
-scalar “GI_cache_radius”
-int “GI_cache_points”
-bool “GI_cache_preview”
-scalar “display_gamma”
-scalar “texture_gamma”
-scalar “shader_gamma”
-scalar “light_gamma”
+int "min_samples"
+int "max_samples"
+bool "progressive"
+int "bucket_size"
+enum "filter"
+scalar "filter_size"
+ref "approx"
+scalar "max_displace"
+bool "motion"
+int "diffuse_samples"
+int "sss_samples"
+int "volume_indirect_samples"
+int "diffuse_depth"
+int "sum_depth"
+bool "shadow"
+bool "caustic"
+scalar "bias"
+scalar "step_size"
+bool "lens"
+bool "volume"
+bool "geometry"
+bool "displace"
+bool "imager"
+bool "texture"
+ref "dicing_camera"
+bool "use_clamp"
+scalar "clamp_value"
+scalar "light_cutoff"
+enum "engine"
+enum "accel_mode"
+scalar "GI_cache_density"
+int "GI_cache_passes"
+scalar "GI_cache_radius"
+int "GI_cache_points"
+bool "GI_cache_preview"
+enum "GI_cache_mode"
+bool "GI_cache_no_leak"
+scalar "GI_cache_light_cutoff"
+scalar "display_gamma"
+scalar "texture_gamma"
+scalar "shader_gamma"
+scalar "light_gamma"
+int "random_lights"
+bool "exposure"
+scalar "exposure_value"
+scalar "exposure_highlight"
+scalar "exposure_shadow"
+scalar "exposure_saturation"
+scalar "exposure_whitepoint"
 ```
 
 The min_samples parameter controls the initial sampling density, while the max_samples parameter controls the final sampling density. When sample value N is less than 0, Elara uses 1 sample for each (2^(-N))^2 pixels. When N is 0, Elara uses 1 sample per pixel. When N is larger than 0, Elara will computes the maximum M which satisifies M*M <= N, then it uses M*M samples per pixel.
@@ -53,11 +63,11 @@ The bucket_size parameter specifies the side length of a bucket in pixel unit. D
 The filter parameter specifies the type of image reconstruction filter, which supports:
 
 ```
-“box”
-“triangle”
-“catmull-rom”
-“gaussian”
-“sinc”
+"box"
+"triangle"
+"catmull-rom"
+"gaussian"
+"sinc"
 ```
 
 The filter_size parameter specifies the width of filtering kernel in pixel unit.
@@ -113,10 +123,10 @@ The light_cutoff parameter is the threshold used for culling samples of direct l
 The engine parameter selects the current global illumination engine to use, it can be:
 
 ```
-“path tracer”
-“bidirectional path tracer”
-“hybrid path tracer”
-“GI cache”
+"path tracer"
+"bidirectional path tracer"
+"hybrid path tracer"
+"GI cache"
 ```
 
 When path tracer or bidirectional path tracer is selected as the current engine, only the number of max_samples will affect the final image quality. Other sample values like diffuse_samples and sss_samples take no effect.
@@ -128,8 +138,8 @@ When the current engine is GI cache, a serial of GI cache generation passes will
 The accel_mode parameter selects which acceleration structure to use, it can be:
 
 ```
-“regular”
-“large”
+"regular"
+"large"
 ```
 
 Comparing to the large mode, the regular mode uses about 2 times more memory, but it’s about 1.5 times faster to render. When it fits into the physical memory, we recommend using regular mode for faster rendering. When the scene is too complex as in many film productions, we recommend using large mode to be more memory efficient.
