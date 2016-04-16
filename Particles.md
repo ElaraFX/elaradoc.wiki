@@ -1,6 +1,6 @@
 The particle object is useful for describing large amounts of particles efficiently using a very compact memory representation.
 
-The node type name of polygon object is "parti". It supports the parameters below:
+The node type name of particle object is "parti". It supports the parameters below:
 
 ```
 enum "mode"
