@@ -135,6 +135,16 @@ When `hybrid path tracer` or `GI cache` is selected as the current engine, other
 
 When the current engine is `GI cache`, a serial of GI cache generation passes will run first, before the final beauty image rendering. The `GI_cache_density` parameter controls the image sampling density for each GI cache generation pass, this value usually does not need to be changed. The `GI_cache_passes` parameter controls how many passes to run in GI cache generation phase. More passes makes the generation phase longer, but results in a cache of higher quality. Increasing this value can reduce splotches in final image when the scene contains high frequency changes of indirect illumination. The `GI_cache_radius` parameter controls the cache query radius for the algorithm to interpolate nearby cache points. The default value is zero, which makes the renderer to compute a radius automatically according to the scene extent. Increasing this value makes the image smoother, at the cost of reduced details and slower rendering. The `GI_cache_points` parameter controls how many points to interpolate for the final beauty image rendering. Similarly, bigger value makes the image smoother, at the cost of reduced details and slower rendering. It’s important to tune the `GI_cache_radius` and `GI_cache_points` parameters to tradeoff between performance and quality for scenes in which the default parameters don’t work well. The `GI_cache_preview` can be enabled for very fast preview of the rendering at a very coarse image quality.
 
+The `GI_cache_mode` parameter supports the following values:
+
+```
+"rebuild"
+"build only"
+"reuse"
+```
+
+The `rebuild` mode will run GI cache generation passes to re-build the GI cache, and use this new GI cache to render the beauty image pass, then it will delete the GI cache after rendering. The `build only` mode will only run GI cache generation passes to build a new GI cache, and it will not delete this cache after rendering. The `reuse` mode will use the GI cache in current memory to render the beauty image pass directly, the GI cache will not be deleted after rendering.
+
 The `accel_mode` parameter selects which acceleration structure to use, it can be:
 
 ```
