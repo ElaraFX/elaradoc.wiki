@@ -17,3 +17,9 @@ To print all supported parameters of node in type `instance`, use:
 ```
 er -info instance
 ```
+
+To render an ESS file named `abc.ess` and pop an OpenGL window for progressive display of the image, use:
+
+```
+er abc.ess -display
+```
