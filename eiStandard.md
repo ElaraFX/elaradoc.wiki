@@ -54,6 +54,9 @@ color|emission_color|1 1 1
 float|emission_weight|0
 
 ### Transparency Layer
+
+Type|Name|Default
+---|---|---
 color|transparency_color|1 1 1
 float|transparency_weight|0
 int|transparency_invert_weight|0
