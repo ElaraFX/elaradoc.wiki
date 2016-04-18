@@ -1,11 +1,11 @@
-### Diffuse Layer
+### Diffuse Layer (漫反射层)
 
-Type|Name|UI Name|Default|Range|Description
----|---|---|---|---|---
-color|diffuse_color|Color|1 1 1|[0, inf)|Tint of diffuse
-float|diffuse_weight|Weight|0.7|[0, 1]|Weight of diffuse
-float|roughness|Roughness|0|[0, 1]|[Oren-Nayar](https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model) based roughness
-float|backlighting_weight|Backlight|0|[0, 1]|Lights can illuminate surface from the back, providing a translucent look.
+Type|Name|UI Name|中文UI名|Default|Range|Description
+---|---|---|---|---|---|---
+color|diffuse_color|Color|色彩|1 1 1|[0, inf)|Tint of diffuse
+float|diffuse_weight|Weight|强度|0.7|[0, 1]|Weight of diffuse
+float|roughness|Roughness|粗糙度|0|[0, 1]|[Oren-Nayar](https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model) based roughness
+float|backlighting_weight|Backlight|背面照明|0|[0, 1]|Lights can illuminate surface from the back, providing a translucent look.
 
 ### Specular Layer
 
