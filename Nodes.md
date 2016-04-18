@@ -1,6 +1,6 @@
 This chapter introduces all built-in nodes of Elara.
 
-Elara uses a **right-handed** coordinate system. For world space and object space, Z axis points up. For camera space, camera direction points towards **negative** direction of Z axis, X axis points to the right, and Y axis points up.
+Elara uses a **right-handed** coordinate system, with **row-major** matrices. For world space and object space, Z axis points up. For camera space, camera direction points towards **negative** direction of Z axis, X axis points to the right, and Y axis points up.
 
 - [Options](Options)
 - [Approximation](Approximation)
