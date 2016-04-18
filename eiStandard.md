@@ -1,11 +1,11 @@
 ### Diffuse Layer
 
-Type|Name|Default
----|---|---
-color|diffuse_color|1 1 1
-float|diffuse_weight|0.7
-float|roughness|0
-float|backlighting_weight|0
+Type|Name|Default|Range
+---|---|---|---
+color|diffuse_color|1 1 1|[0, inf)
+float|diffuse_weight|0.7|[0, 1]
+float|roughness|[0, 1]
+float|backlighting_weight|[0, 1]
 
 ### Specular Layer
 
