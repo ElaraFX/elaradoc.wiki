@@ -43,6 +43,8 @@ int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|A **Boolean**, wh
 
 ### Sub-Surface Scattering Layer (次表面散射层)
 
+This layer uses a BSSRDF with Gaussian profile for rendering SSS effects.
+
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 color|sss_color|Color|颜色|1 1 1|[0, inf)|Tint of SSS
