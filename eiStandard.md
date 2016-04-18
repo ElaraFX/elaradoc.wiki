@@ -1,3 +1,5 @@
+eiStandard is a monolithic shader designed to be physically based and energy conserving.
+
 ### Diffuse Layer (漫反射层)
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
