@@ -14,7 +14,7 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 color|specular_color|Color|色彩|1 1 1|[0, inf)|Tine of specular
 float|specular_weight|Weight|强度|0.2|[0, 1]|Weight of specular
 int|specular_mode|Mode|模式|0|Ward, GGX|BRDF of specular, can be [Ward](http://www.graphics.cornell.edu/~bjw/wardnotes.pdf) (0), which supports anisotropic reflection; or [GGX](http://www.graphics.cornell.edu/~bjw/microfacetbsdf.pdf) (1), which gives a wider spread of glow.
-float|glossiness|Glossiness|光泽度|90|[0, 100]|Higher value gives a sharper reflection/smaller highlight, while lower value gives a rougher reflection/wider highlight.
+float|glossiness|Glossiness|光泽度|90|[0, 100]|Higher value gives a sharper reflection/smaller highlight, while lower value gives a more blurred reflection/wider highlight.
 float|anisotropy|Anisotropy|各向异性强度|1|[0, 1]|Lower value gives a more anisotropic look. No anisotropic effect when the value is 1.
 float|rotation|Rotation|各向异性角度|0|[0, 2*pi]|Rotate the anisotropic BRDF around shading normal with given angle in radians.
 float|fresnel_ior_glossy|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
@@ -29,13 +29,13 @@ float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fre
 
 ### Refraction Layer (折射层)
 
-Type|Name|UI Name|中文UI名|Default
----|---|---|---|---
-color|refraction_color|Color|色彩|1 1 1
-float|refraction_weight|Weight|强度|0
-float|refraction_glossiness|Glossiness|光泽度|100
-float|ior|IOR|折射率|1.5
-int|refraction_invert_weight|Invert Weight|反转强度|0
+Type|Name|UI Name|中文UI名|Default|Range|Description
+---|---|---|---|---|---|---
+color|refraction_color|Color|色彩|1 1 1|[0, inf)|Tint of refraction
+float|refraction_weight|Weight|强度|0|[0, 1]|Weight of refraction
+float|refraction_glossiness|Glossiness|光泽度|100|[0, 100]|Higher value gives a sharper refraction, while lower value gives a more blurred refraction.
+float|ior|IOR|折射率|1.5|[0, inf)|Index of refraction, which affects both the direction of refracted rays and the Fresnel effect.
+int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is 1, invert refraction weight, making it 1 - refraction_weight
 
 ### Sub-Surface Scattering Layer
 
