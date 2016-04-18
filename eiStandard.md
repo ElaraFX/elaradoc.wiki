@@ -59,4 +59,4 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 color|transparency_color|Color|颜色|1 1 1|[0, inf)|Tint of transparency
 float|transparency_weight|Weight|强度|0|[0, 1]|Weight of transparency
-int|transparency_invert_weight|Invert Weight|反转强度|0|When the value is 1, invert transparency weight, making it 1 - transparency_weight
+int|transparency_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is 1, invert transparency weight, making it 1 - transparency_weight
