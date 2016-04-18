@@ -13,3 +13,9 @@ Elara uses a right-handed coordinate system. For world space and object space, Z
 - [Lights](Lights)
 - [OSL Shader Group](OSL-Shader-Group)
 - [Material](Material)
+- Standard Shaders
+  - [eiStandard](eiStandard)
+  - [eiSkin](eiSkin)
+  - [eiHair](eiHair)
+  - [eiSky](eiSky)
+  - [eiVolume](eiVolume)
