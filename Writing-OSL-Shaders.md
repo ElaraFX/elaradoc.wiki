@@ -4,6 +4,7 @@ Elara uses OSL as its native shading language. It’s essential to understand OS
 - Don't write something like `color(1)` in current version of OSL, this will cause runtime error. Use `color(1, 1, 1)` instead.
 - Don't use `return` in OSL, which may not execute correctly. Use `if...else...` instead.
 
+### Shader Types
 - [Surface Shader](Surface-Shader)
 - [Displacement Shader](Displacement-Shader)
 - [Imager Shader](Imager-Shader)
