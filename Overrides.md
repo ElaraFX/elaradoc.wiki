@@ -1,5 +1,5 @@
 Elara supports overriding parameters in the ESS file using command line arguments.
-___
+
 An override statement starts with a command name prefixed with `-`, followed by a list of arguments separated by space.
 
 A command line can contain multiple override statements.
