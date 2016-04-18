@@ -59,6 +59,8 @@ float|emission_weight|Weight|强度|0|[0, inf)|Intensity of emission
 
 ### Transparency Layer (透明层)
 
+> **Note** This layer is only designed to model leaves out of opacity maps. It will cut all other layers for shading points with weight set to 1. If you want to simulate transparent objects while preserving highlights or reflections, please use refraction layer instead. You can set IOR to 1 in refraction layer to make an object transparent while keeping highlights or reflections shiny.
+
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 color|transparency_color|Color|颜色|1 1 1|[0, inf)|Tint of transparency
