@@ -49,14 +49,14 @@ color|sss_scale_color|Scale Color|散射颜色|1 1 1|[0, inf)|Scale to scatterin
 ### Emission Layer (自发光层)
 
 Type|Name|UI Name|中文UI名|Default
----|---|---|---
+---|---|---|---|---
 color|emission_color|Color|颜色|1 1 1
 float|emission_weight|Weight|强度|0
 
 ### Transparency Layer (透明层)
 
-Type|Name|UI Name|Default
----|---|---|---
+Type|Name|UI Name|中文UI名|Default
+---|---|---|---|---
 color|transparency_color|Color|颜色|1 1 1
 float|transparency_weight|Weight|强度|0
 int|transparency_invert_weight|Invert Weight|反转强度|0
