@@ -7,17 +7,17 @@ float|diffuse_weight|Weight|强度|0.7|[0, 1]|Weight of diffuse
 float|roughness|Roughness|粗糙度|0|[0, 1]|[Oren-Nayar](https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model) based roughness
 float|backlighting_weight|Backlight|背面照明|0|[0, 1]|Lights can illuminate surface from the back, providing a translucent look.
 
-### Specular Layer
+### Specular Layer (高光反射层)
 
-Type|Name|Default
----|---|---
-color|specular_color|1 1 1
-float|specular_weight|0.2
-int|specular_mode|0
-float|glossiness|90
-float|anisotropy|1
-float|rotation|0
-float|fresnel_ior_glossy|1.5
+Type|Name|UI Name|中文UI名|Default|Range|Description
+---|---|---|---|---|---|---
+color|specular_color|Color|色彩|1 1 1|[0, inf)|Tine of specular
+float|specular_weight|Weight|强度|0.2|[0, 1]|Weight of specular
+int|specular_mode|Mode|模式|0|Ward, GGX|BRDF of specular, can be [Ward](http://www.graphics.cornell.edu/~bjw/wardnotes.pdf) (0), which supports anisotropic reflection; or [GGX](http://www.graphics.cornell.edu/~bjw/microfacetbsdf.pdf) (1), which gives a wider spread of glow.
+float|glossiness|Glossiness|光泽度|90|[0, 100]|Higher value gives a sharper reflection/smaller highlight, while lower value gives a rougher reflection/wider highlight.
+float|anisotropy|Anisotropy|各向异性强度|1|[0, 1]|Lower value gives a more anisotropic look. No anisotropic effect when the value is 1.
+float|rotation|Rotation|各向异性角度|0|[0, 2*pi]|Rotate the anisotropic BRDF around shading normal with given angle in radians.
+float|fresnel_ior_glossy|Fresnel IOR|菲涅尔IOR|1.5|Values larger than 1 gives less Fresnel effect.
 
 ### Reflection Layer
 
