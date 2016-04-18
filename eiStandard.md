@@ -17,7 +17,7 @@ int|specular_mode|Mode|模式|0|Ward, GGX|BRDF of specular, can be [Ward](http:/
 float|glossiness|Glossiness|光泽度|90|[0, 100]|Higher value gives a sharper reflection/smaller highlight, while lower value gives a rougher reflection/wider highlight.
 float|anisotropy|Anisotropy|各向异性强度|1|[0, 1]|Lower value gives a more anisotropic look. No anisotropic effect when the value is 1.
 float|rotation|Rotation|各向异性角度|0|[0, 2*pi]|Rotate the anisotropic BRDF around shading normal with given angle in radians.
-float|fresnel_ior_glossy|Fresnel IOR|菲涅尔IOR|1.5|[0, inf)|Values larger than 1 gives less Fresnel effect.
+float|fresnel_ior_glossy|Fresnel IOR|菲涅尔IOR|1.5|[0, inf)|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
 
 ### Reflection Layer
 
