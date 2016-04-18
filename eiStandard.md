@@ -39,21 +39,21 @@ int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is
 
 ### Sub-Surface Scattering Layer (次表面散射层)
 
-Type|Name|UI Name|中文UI名|Default
----|---|---|---|---
-color|sss_color|Color|色彩|1 1 1
-float|sss_weight|Weight|强度|0
-float|sss_scale|Scale|范围|1
-color|sss_scale_color|Scale Color|散射颜色|1 1 1
+Type|Name|UI Name|中文UI名|Default|Range|Description
+---|---|---|---|---|---|---
+color|sss_color|Color|色彩|1 1 1|[0, inf)|Tint of SSS
+float|sss_weight|Weight|强度|0|[0, 1]|Weight of SSS
+float|sss_scale|Scale|范围|1|[0, inf)|Scattering radius in world space
+color|sss_scale_color|Scale Color|散射颜色|1 1 1|[0, inf)|Scale to scattering radius per color channel
 
-### Emission Layer
+### Emission Layer (自发光层)
 
 Type|Name|Default
 ---|---|---
 color|emission_color|1 1 1
 float|emission_weight|0
 
-### Transparency Layer
+### Transparency Layer (透明层)
 
 Type|Name|Default
 ---|---|---
