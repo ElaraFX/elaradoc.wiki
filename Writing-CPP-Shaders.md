@@ -9,6 +9,6 @@ To make a C++ shader compiled using Elara SDK, one must setup a DSO project as:
   - Statically link to `liber.lib`
   - Include all-in-one header file `<ei_shaderx.h>`
 
-- [Camera Node](Camera-Node)
 - [Light Filter](Light-Filter)
 - [Geometry Shader](Geometry-Shader)
+- [Camera Node](Camera-Node)
