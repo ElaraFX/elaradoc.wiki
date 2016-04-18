@@ -1,7 +1,7 @@
 ### Diffuse Layer
 
 Type|Name|UI Name|Default|Range
----|---|---|---
+---|---|---|---|---
 color|diffuse_color|Color|1 1 1|[0, inf)
 float|diffuse_weight|Weight|0.7|[0, 1]
 float|roughness|Roughness|0|[0, 1]
