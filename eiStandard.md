@@ -21,7 +21,7 @@ float|fresnel_ior_glossy|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjust
 
 ### Mirror Reflection Layer (镜面反射层)
 
-> **Note** This layer is only designed for rendering perfectly specular mirrors and glasses. You don't need to enable this for _reflection_ to work. Usually you only need to use specular layer to generate glossy reflection. Enabling this layer at the same time with specular layer is only useful for simulating materials composed of two reflective layers, like car paint. But this can decrease the rendering performance, so try not to use them at the same time for most materials.
+> **Note** This layer is only designed for rendering perfectly specular mirrors and glasses. You **don't** need to enable this for _reflection_ to work. Usually you only need to use specular layer to generate glossy reflection. Enabling this layer at the same time with specular layer is only useful for simulating materials composed of two reflective layers, like car paint. But this can decrease the rendering performance, so try not to use them at the same time for most materials.
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
