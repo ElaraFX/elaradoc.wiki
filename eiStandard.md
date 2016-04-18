@@ -2,7 +2,7 @@
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-color|diffuse_color|Color|色彩|1 1 1|[0, inf)|Tint of diffuse
+color|diffuse_color|Color|颜色|1 1 1|[0, inf)|Tint of diffuse
 float|diffuse_weight|Weight|强度|0.7|[0, 1]|Weight of diffuse
 float|roughness|Roughness|粗糙度|0|[0, 1]|[Oren-Nayar](https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model) based roughness
 float|backlighting_weight|Backlight|背面照明|0|[0, 1]|Lights can illuminate surface from the back, providing a translucent look.
@@ -11,7 +11,7 @@ float|backlighting_weight|Backlight|背面照明|0|[0, 1]|Lights can illuminate 
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-color|specular_color|Color|色彩|1 1 1|[0, inf)|Tine of specular
+color|specular_color|Color|颜色|1 1 1|[0, inf)|Tine of specular
 float|specular_weight|Weight|强度|0.2|[0, 1]|Weight of specular
 int|specular_mode|Mode|模式|0|Ward, GGX|BRDF of specular, can be [Ward](http://www.graphics.cornell.edu/~bjw/wardnotes.pdf) (0), which supports anisotropic reflection; or [GGX](http://www.graphics.cornell.edu/~bjw/microfacetbsdf.pdf) (1), which gives a wider spread of glow.
 float|glossiness|Glossiness|光泽度|90|[0, 100]|Higher value gives a sharper reflection/smaller highlight, while lower value gives a more blurred reflection/wider highlight.
@@ -23,7 +23,7 @@ float|fresnel_ior_glossy|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjust
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-color|reflection_color|Color|色彩|1 1 1|[0, inf)|Tint of mirror reflection
+color|reflection_color|Color|颜色|1 1 1|[0, inf)|Tint of mirror reflection
 float|reflection_weight|Weight|强度|0|[0, 1]|Weight of mirror reflection
 float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
 
@@ -31,7 +31,7 @@ float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fre
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-color|refraction_color|Color|色彩|1 1 1|[0, inf)|Tint of refraction
+color|refraction_color|Color|颜色|1 1 1|[0, inf)|Tint of refraction
 float|refraction_weight|Weight|强度|0|[0, 1]|Weight of refraction
 float|refraction_glossiness|Glossiness|光泽度|100|[0, 100]|Higher value gives a sharper refraction, while lower value gives a more blurred refraction.
 float|ior|IOR|折射率|1.5|[0, inf)|Index of refraction, which affects both the direction of refracted rays and the Fresnel effect.
@@ -41,22 +41,22 @@ int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-color|sss_color|Color|色彩|1 1 1|[0, inf)|Tint of SSS
+color|sss_color|Color|颜色|1 1 1|[0, inf)|Tint of SSS
 float|sss_weight|Weight|强度|0|[0, 1]|Weight of SSS
 float|sss_scale|Scale|范围|1|[0, inf)|Scattering radius in world space
 color|sss_scale_color|Scale Color|散射颜色|1 1 1|[0, inf)|Scale to scattering radius per color channel
 
 ### Emission Layer (自发光层)
 
-Type|Name|Default
----|---|---
-color|emission_color|1 1 1
-float|emission_weight|0
+Type|Name|UI Name|中文UI名|Default
+---|---|---|---
+color|emission_color|Color|颜色|1 1 1
+float|emission_weight|Weight|强度|0
 
 ### Transparency Layer (透明层)
 
-Type|Name|Default
----|---|---
-color|transparency_color|1 1 1
-float|transparency_weight|0
-int|transparency_invert_weight|0
+Type|Name|UI Name|Default
+---|---|---|---
+color|transparency_color|Color|颜色|1 1 1
+float|transparency_weight|Weight|强度|0
+int|transparency_invert_weight|Invert Weight|反转强度|0
