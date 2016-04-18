@@ -37,14 +37,14 @@ float|refraction_glossiness|Glossiness|光泽度|100|[0, 100]|Higher value gives
 float|ior|IOR|折射率|1.5|[0, inf)|Index of refraction, which affects both the direction of refracted rays and the Fresnel effect.
 int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is 1, invert refraction weight, making it 1 - refraction_weight
 
-### Sub-Surface Scattering Layer
+### Sub-Surface Scattering Layer (次表面散射层)
 
-Type|Name|Default
----|---|---
-color|sss_color|1 1 1
-float|sss_weight|0
-float|sss_scale|1
-color|sss_scale_color|1 1 1
+Type|Name|UI Name|中文UI名|Default
+---|---|---|---|---
+color|sss_color|Color|色彩|1 1 1
+float|sss_weight|Weight|强度|0
+float|sss_scale|Scale|范围|1
+color|sss_scale_color|Scale Color|散射颜色|1 1 1
 
 ### Emission Layer
 
