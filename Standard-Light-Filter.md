@@ -3,7 +3,7 @@ Elara provides a standard light filter in `liber_shader` DSO, which can:
 - Add artistic attenuation to lights
 - Apply IES web distribution to lights
 
-To apply this filer to a light, users can create a node of this filter type, and assign the node reference to the `light_shader` parameter of light node.
+To apply this filter to a light, users can create a node of this filter type, and assign the node reference to the `light_shader` parameter of light node.
 
 This filter has the following parameters:
 
