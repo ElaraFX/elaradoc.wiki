@@ -27,15 +27,15 @@ color|reflection_color|Color|色彩|1 1 1|[0, inf)|Tint of mirror reflection
 float|reflection_weight|Weight|强度|0|[0, 1]|Weight of mirror reflection
 float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
 
-### Refraction Layer
+### Refraction Layer (折射层)
 
-Name|Type|Default
----|---|---
-color|refraction_color|1 1 1
-float|refraction_weight|0
-float|refraction_glossiness|100
-float|ior|1.5
-int|refraction_invert_weight|0
+Type|Name|UI Name|中文UI名|Default
+---|---|---|---|---
+color|refraction_color|Color|色彩|1 1 1
+float|refraction_weight|Weight|强度|0
+float|refraction_glossiness|Glossiness|光泽度|100
+float|ior|IOR|折射率|1.5
+int|refraction_invert_weight|Invert Weight|反转强度|0
 
 ### Sub-Surface Scattering Layer
 
