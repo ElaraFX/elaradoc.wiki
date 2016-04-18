@@ -25,7 +25,7 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 color|reflection_color|Color|色彩|1 1 1|[0, inf)|Tint of mirror reflection
 float|reflection_weight|Weight|强度|0|[0, 1]|Weight of mirror reflection
-float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
+float|fresnel_ior|Fresnel IOR|菲涅尔曲线|1.5|[0, inf)|IOR for adjusting Fresnel effect using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation). Values larger than 1 gives less Fresnel effect.
 
 ### Refraction Layer
 
