@@ -35,7 +35,7 @@ color|refraction_color|Color|颜色|1 1 1|[0, inf)|Tint of refraction
 float|refraction_weight|Weight|强度|0|[0, 1]|Weight of refraction
 float|refraction_glossiness|Glossiness|光泽度|100|[0, 100]|Higher value gives a sharper refraction, while lower value gives a more blurred refraction.
 float|ior|IOR|折射率|1.5|[0, inf)|Index of refraction, which affects both the direction of refracted rays and the Fresnel effect.
-int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is 1, invert refraction weight, making it 1 - refraction_weight
+int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|A **Boolean**, when the value is 1, invert refraction weight, making it 1 - refraction_weight
 
 ### Sub-Surface Scattering Layer (次表面散射层)
 
@@ -59,4 +59,4 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 color|transparency_color|Color|颜色|1 1 1|[0, inf)|Tint of transparency
 float|transparency_weight|Weight|强度|0|[0, 1]|Weight of transparency
-int|transparency_invert_weight|Invert Weight|反转强度|0|0, 1|When the value is 1, invert transparency weight, making it 1 - transparency_weight
+int|transparency_invert_weight|Invert Weight|反转强度|0|0, 1|A **Boolean**, when the value is 1, invert transparency weight, making it 1 - transparency_weight
