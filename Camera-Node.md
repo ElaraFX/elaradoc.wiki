@@ -2,6 +2,6 @@ Elara allows users to define a custom camera node for transforming scene geometr
 
 The source code in
 
-https://github.com/ElaraFX/elaradoc/tree/master/CPP_tutorials/tutorial_3_dof_camera
+[Tutorial 3: DOF Camera](https://github.com/ElaraFX/elaradoc/tree/master/CPP_tutorials/tutorial_3_dof_camera)
 
 implements a camera node to simulate depth of field effects using a disc shaped lens.
