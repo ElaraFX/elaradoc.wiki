@@ -11,3 +11,4 @@ face-varying|Per-face-vertex constant value
 
 After declaring primitive variables, one can use ordinary type operators or array type operators to assign primitive variables.
 
+> **Note** After declaring a primitive variable, always set its array data, otherwise errors can occur.
