@@ -71,7 +71,9 @@ int|transparency_invert_weight|Invert Weight|反转强度|0|0, 1|A **Boolean**, 
 
 ### Bump Mapping (凹凸映射）
 
+> **Note** The separate normal mapping is deprecated and should not be used. Users can implement normal mapping by connecting in with vectors computed by normal to bump node.
+
 Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
-vector|bump_map_bump|Texture|纹理|/|/|Should be connected to delta vector of bumped_normal - original_normal
+vector|bump_map_bump|Texture|纹理|/|/|Should be connected in with delta vector of bumped_normal - original_normal
 float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize(original_normal + bump_weight * bump_map_bump)
