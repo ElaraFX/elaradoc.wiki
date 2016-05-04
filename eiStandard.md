@@ -79,3 +79,7 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 ---|---|---|---|---|---|---
 vector|bump_map_bump|Texture|纹理|/|/|Should be connected in with delta vector of bumped_normal - original_normal
 float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize(original_normal + bump_weight * bump_map_bump)
+
+### Examples
+
+![Glass and Matte](mtl_glass.png)
