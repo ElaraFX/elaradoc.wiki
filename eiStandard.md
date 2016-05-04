@@ -41,6 +41,8 @@ float|refraction_glossiness|Glossiness|光泽度|100|[0, 100]|Higher value gives
 float|ior|IOR|折射率|1.5|[0, inf)|Index of refraction, which affects both the direction of refracted rays and the Fresnel effect.
 int|refraction_invert_weight|Invert Weight|反转强度|0|0, 1|A **Boolean**, when the value is 1, invert refraction weight, making it 1 - refraction_weight
 
+> **Note** When refraction layer is used, the Fresnel IOR of specular layer and reflection layer are replaced by refraction IOR, in order to maintain energy conservation.
+
 ### Sub-Surface Scattering Layer (次表面散射层)
 
 This layer uses a BSSRDF with [Gaussian profile](https://naml.us/~irving/papers/deon2011_subsurface.pdf) for rendering SSS effects.
