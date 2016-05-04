@@ -82,4 +82,11 @@ float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize
 
 ### Examples
 
-![Glass and Matte](mtl_glass.png)
+![](mtl_glass.png)
+![](mtl_metal.png)
+![](mtl_brushed_metal.png)
+![](mtl_brushed_metal_rotated.png)
+![](mtl_ceramic.png)
+![](mtl_rough_glass.png)
+![](mtl_jade.png)
+![](mtl_gold.png)
