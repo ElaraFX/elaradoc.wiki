@@ -80,17 +80,44 @@ Type|Name|UI Name|中文UI名|Default|Range|Description
 vector|bump_map_bump|Texture|纹理|/|/|Should be connected in with delta vector of bumped_normal - original_normal
 float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize(original_normal + bump_weight * bump_map_bump)
 
-### Examples
+### Material Examples
 
+#### Glass
 ![](mtl_glass.png)
+
+#### Metal
 ![](mtl_metal.png)
+
+#### Brushed Metal (Vertical)
 ![](mtl_brushed_metal.png)
+Note the effects of vertical anisotropic reflections.
+
+#### Brushed Metal (Horizontal)
 ![](mtl_brushed_metal_rotated.png)
+Note the effects of horizontal anisotropic reflections.
+
+#### Ceramic
 ![](mtl_ceramic.png)
+
+#### Rough Glass
 ![](mtl_rough_glass.png)
+
+#### Jade
 ![](mtl_jade.png)
+
+#### Gold
 ![](mtl_gold.png)
+
+#### Car Paint
 ![](mtl_carpaint.png)
+Car paint is usually made of multiple layers. Here we use specular reflection to simulate flakes, and use mirror reflection to simulate clear-coat.
+
+#### Leather
 ![](mtl_leather.png)
+
+### Glass cup with Wine inside
 ![](mtl_wine.png)
+When the models of cup and wine overlap a little, the rendering looks like the image above.
+
 ![](mtl_wine_non_overlap.png)
+When the models of cup and wine don't overlap, the rendering looks weird.
