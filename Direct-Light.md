@@ -24,3 +24,10 @@ The `face` parameter supports the following values:
 When the value is `front`, the light only illuminates the side along the light direction. When the value is `back`, the light only illuminates the other side opposite to the light direction. When the value is `both`, both sides will be illuminated.
 
 The `hardness` parameter is used to simulate natural sun. It’s the cosine of the half angle of the cone sustained by the sun disk. Smaller value generates softer shadows. The default value is 1, which generates hard shadows.
+
+Given the distance from sun to earth is 149,597,870 km, and the radius of sun is 695,500 km, one can use the code below to compute hardness for natural sun:
+
+```
+float sun_size_scale = 1.0f;
+float hardness = cos(atan2(695500.0 * sun_size_scale, 149597870.0));
+```
