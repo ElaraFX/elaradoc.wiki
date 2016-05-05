@@ -90,3 +90,5 @@ float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize
 ![](mtl_rough_glass.png)
 ![](mtl_jade.png)
 ![](mtl_gold.png)
+![](mtl_carpaint.png)
+![](mtl_leather.png)
