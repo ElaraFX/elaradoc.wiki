@@ -90,10 +90,12 @@ float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize
 
 #### Brushed Metal (Vertical)
 ![](mtl_brushed_metal.png)
+
 Note the effects of vertical anisotropic reflections.
 
 #### Brushed Metal (Horizontal)
 ![](mtl_brushed_metal_rotated.png)
+
 Note the effects of horizontal anisotropic reflections.
 
 #### Ceramic
@@ -110,14 +112,17 @@ Note the effects of horizontal anisotropic reflections.
 
 #### Car Paint
 ![](mtl_carpaint.png)
+
 Car paint is usually made of multiple layers. Here we use specular reflection to simulate flakes, and use mirror reflection to simulate clear-coat.
 
 #### Leather
 ![](mtl_leather.png)
 
-### Glass cup with Wine inside
+### Glass cup with wine inside
 ![](mtl_wine.png)
+
 When the models of cup and wine overlap a little, the rendering looks like the image above.
 
 ![](mtl_wine_non_overlap.png)
+
 When the models of cup and wine don't overlap, the rendering looks weird.
