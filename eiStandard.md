@@ -101,6 +101,9 @@ Note the effects of horizontal anisotropic reflections.
 #### Ceramic
 ![](mtl_ceramic.png)
 
+#### Plastic
+![](mtl_plastic.png)
+
 #### Rough Glass
 ![](mtl_rough_glass.png)
 
@@ -118,7 +121,7 @@ Car paint is usually made of multiple layers. Here we use specular reflection to
 #### Leather
 ![](mtl_leather.png)
 
-### Glass cup with wine inside
+#### Glass cup with wine inside
 ![](mtl_wine.png)
 
 When the models of cup and wine overlap a little, the rendering looks like the image above.
@@ -126,3 +129,18 @@ When the models of cup and wine overlap a little, the rendering looks like the i
 ![](mtl_wine_non_overlap.png)
 
 When the models of cup and wine don't overlap, the rendering looks weird.
+
+#### Displacement
+![](mtl_displace.png)
+
+#### Emission
+![](mtl_emission.png)
+![](mtl_emission_meshlight.png)
+
+#### Matte
+![](mtl_matte.png)
+![](mtl_matte_rough.png)
+![](mtl_matte_backlight.png)
+
+#### Transparent
+![](mtl_transp.png)
