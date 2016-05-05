@@ -29,7 +29,9 @@ Given the distance from sun to earth is 149,597,870 km, and the radius of sun is
 
 ```
 double sun_size_scale = 1.0;
-double hardness = cos(atan2(695500.0 * sun_size_scale, 149597870.0));
+double sun_size = 695500.0 * sun_size_scale;
+double sun_dist = 149597870.0;
+double hardness = cos(asin(sun_size / (sun_dist + sun_size)));
 ```
 
 When the `sun_size_scale` is set to 1, the `hardness` is 0.999989.
