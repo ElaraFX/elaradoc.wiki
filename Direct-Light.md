@@ -28,6 +28,6 @@ The `hardness` parameter is used to simulate natural sun. It’s the cosine of t
 Given the distance from sun to earth is 149,597,870 km, and the radius of sun is 695,500 km, one can use the code below to compute hardness for natural sun:
 
 ```
-float sun_size_scale = 1.0f;
-float hardness = cos(atan2(695500.0 * sun_size_scale, 149597870.0));
+double sun_size_scale = 1.0;
+double hardness = cos(atan2(695500.0 * sun_size_scale, 149597870.0));
 ```
