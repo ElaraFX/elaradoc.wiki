@@ -144,6 +144,9 @@ When the models of cup and wine don't overlap, the rendering looks weird.
 #### Matte
 ![](mtl_matte.png)
 ![](mtl_matte_rough.png)
+
+The roughness parameter above is useful for simulating materials like fabric or cloth.
+
 ![](mtl_matte_backlight.png)
 
 #### Transparent
