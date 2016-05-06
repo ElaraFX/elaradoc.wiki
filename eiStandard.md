@@ -131,8 +131,10 @@ When the models of cup and wine overlap a little, the rendering looks like the i
 When the models of cup and wine don't overlap, the rendering looks less realistic.
 
 #### Wood
+![](mtl_wood.png)
 
 #### Polished Stone
+![](mtl_stone.png)
 
 #### Displacement
 ![](mtl_displace.png)
