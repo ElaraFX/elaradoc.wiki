@@ -128,7 +128,7 @@ When the models of cup and wine overlap a little, the rendering looks like the i
 
 ![](mtl_wine_non_overlap.png)
 
-When the models of cup and wine don't overlap, the rendering looks weird.
+When the models of cup and wine don't overlap, the rendering looks less realistic.
 
 #### Wood
 
