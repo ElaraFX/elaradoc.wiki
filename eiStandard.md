@@ -89,12 +89,12 @@ float|bump_weight|Weight|强度|0|(-inf, inf)|The final normal will be normalize
 ![](mtl_metal.png)
 
 #### Brushed Metal (Vertical)
-![](mtl_brushed_metal.png)
+![](mtl_metal_vertical.png)
 
 Note the effects of vertical anisotropic reflections.
 
 #### Brushed Metal (Horizontal)
-![](mtl_brushed_metal_rotated.png)
+![](mtl_metal_horizontal.png)
 
 Note the effects of horizontal anisotropic reflections.
 
