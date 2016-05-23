@@ -8,6 +8,8 @@ Then, just create a lightmap baker node, and connect it to camera node:
 
 ```
 node "lightmap_baker" "my_baker"
+    ref[] "poly_instances"
+        ...
 end
 
 node "camera" "my_camera"
@@ -15,3 +17,8 @@ node "camera" "my_camera"
     ...
 end
 ```
+
+The lightmap baker supports the following parameters:
+
+Parameter name|Parameter type|Description
+---|---|---
