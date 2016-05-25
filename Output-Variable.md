@@ -20,3 +20,23 @@ The `use_gamma` parameter determines if the global display gamma value should be
 
 The `use_exposure` parameter determines if the global exposure settings should be applied to this output variable.
 
+##### Built-in AOVs
+
+Elara provides a few built-in AOVs which are components in light path expression.
+
+Name|Description
+---|---
+aov_alpha|Standard alpha
+aov_direct_illum|Direct illumination
+aov_indirect_illum|Indirect illumination
+aov_sss|Sub-surface scattering
+aov_holdout|Holdout
+aov_emission|Emission
+aov_direct_diffuse|Direct diffuse
+aov_direct_specular|Direct specular
+aov_shadow|Standard shadow
+aov_direct_translucent|Direct translucent
+aov_indirect_translucent|Indirect translucent
+aov_transparent|Transparent
+aov_reflection|Specular reflection
+aov_refraction|Specular refraction
