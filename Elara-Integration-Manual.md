@@ -1,4 +1,5 @@
 - [Introduction](Introduction)
+- [Installation and Licensing](Installation-and-Licensing)
 - [Architecture](Architecture)
 - [SDK Folder Structures](SDK-Folder-Structures)
 - [Rendering Context](Rendering-Context)
@@ -11,3 +12,4 @@
 - [Nodes](Nodes)
 - [Writing OSL Shaders](Writing-OSL-Shaders)
 - [Writing C++ Shaders](Writing-CPP-Shaders)
+
