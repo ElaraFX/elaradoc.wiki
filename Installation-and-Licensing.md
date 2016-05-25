@@ -6,7 +6,7 @@ Basically, users only need to unzip the package, then the SDK is ready for use.
 
 #### Purchasing license
 
-Unlicensed copy of Elara will generate images with watermarks. Please email to marketing@rendease.com for price details and purchasing license.
+Unlicensed copy of Elara will generate images with watermarks. Please email to marketing@rendease.com for price details and purchase requests.
 
 To grant you a license, we need to know the unique ID of your machine. To view it, you need to download and install Elara, then find `er` executable in your installation folder, and type in this command:
 
