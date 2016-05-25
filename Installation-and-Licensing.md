@@ -29,9 +29,9 @@ For end-user license agreement, see:
 
 http://www.rendease.com/licensing
 
-Once you are granted a license of Elara core. Please create a text file (which must use .txt as file extension), and copy the license code into it. Then This text file is your license file.
+Once you are granted a license of Elara core, please create a text file (which must use .txt as file extension), and copy the license code into it. Then This text file is your license file.
 
-Elara uses network floating licensing. You need to have a machine running license server program in your LAN, other machines in the LAN can dynamically borrow licenses owned by this machine. Each license can allow a few number of machines to run Elara. If you have multiple licenses, you can use them at the same time.
+Elara uses **network floating licensing** model. You need to have a machine running license server program in your LAN, other machines in the LAN can dynamically borrow licenses owned by this machine. Each license can allow a few number of machines to run Elara. If you have multiple licenses, you can use them at the same time.
 
 You can also use your local machine to run the license server program, to provide licensing service for your local rendering.
 
