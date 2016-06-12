@@ -1,5 +1,7 @@
 eiStandard is a monolithic shader designed to be physically based and energy conserving.
 
+> **Important** To make sure physically based shaders render correctly, users must make sure the directions of geometric normal vectors are consistent with the directions of shading normal vectors, they should not point to opposite sides.
+
 ### Diffuse Layer (漫反射层)
 
 Type|Name|UI Name|中文UI名|Default|Range|Description
