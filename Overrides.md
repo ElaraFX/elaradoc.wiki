@@ -57,6 +57,13 @@ To override the bucket size, one can use:
 However, it's usually not recommended to change bucket size since it's better automatically determined by the renderer for optimal performance.
 
 ---
+To enable/disable automatic bucket subdivision, use:
+
+```
+-auto_bucket_subdiv on/off
+```
+
+---
 To override the minimum and maximum number of AA samples, use:
 
 ```
