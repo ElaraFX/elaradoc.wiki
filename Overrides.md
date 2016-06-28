@@ -156,8 +156,8 @@ To run the rendering in interactive mode, add:
 
 You can interactively navigate the scene using:
 
----|---
 Operation|Control
+---|---
 Orbit|Drag with left mouse button pressed
 Pan|Drag with middle mouse button pressed, or drag with left mouse button pressed, and Ctrl key hold
 Zoom|Scroll middle mouse wheel, or drag with left mouse button pressed, and Shift key hold
