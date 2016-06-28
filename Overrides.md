@@ -57,6 +57,13 @@ To override the bucket size, one can use:
 However, it's usually not recommended to change bucket size since it's better automatically determined by the renderer for optimal performance.
 
 ---
+To override the minimum and maximum number of AA samples, use:
+
+```
+-samples min_samples max_samples
+```
+
+---
 To override the built-in exposure control (tone mapping) settings, one can use:
 
 ```
@@ -123,3 +130,34 @@ To change the maximum files that can be opened concurrently by texture system, u
 ```
 -texture_openfiles count
 ```
+
+---
+To parse the ESS file only, and ignore render commands, add:
+
+```
+-ignore_render
+```
+
+---
+To view rendering with an OpenGL based window, add:
+
+```
+-display
+```
+
+Note that to make this feature work, an OpenGL display driver must be available on your system.
+
+---
+To run the rendering in interactive mode, add:
+
+```
+-interactive
+```
+
+You can interactively navigate the scene using:
+
+---|---
+Operation|Control
+Orbit|Drag with left mouse button pressed
+Pan|Drag with middle mouse button pressed, or drag with left mouse button pressed, and Ctrl key hold
+Zoom|Scroll middle mouse wheel, or drag with left mouse button pressed, and Shift key hold
