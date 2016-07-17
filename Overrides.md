@@ -71,6 +71,16 @@ To override the progressive rendering toggle, use:
 ```
 
 ---
+To override the engine, use one of the following lines:
+
+```
+-engine path
+-engine bidirectional
+-engine hybrid
+-engine cache
+```
+
+---
 To override the GI cache parameters, use one of the following lines:
 
 ```
