@@ -71,12 +71,30 @@ To override the progressive rendering toggle, use:
 ```
 
 ---
-To override the engine, use one of the following lines:
+To override the engine with path tracer, use:
 
 ```
 -engine path
+```
+
+---
+To override the engine with bidirectional path tracer, use:
+
+```
 -engine bidirectional
+```
+
+---
+To override the engine with hybrid path tracer, use:
+
+```
 -engine hybrid
+```
+
+---
+To override the engine with GI cache, use:
+
+```
 -engine cache
 ```
 
