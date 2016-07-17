@@ -71,6 +71,13 @@ To override the minimum and maximum number of AA samples, use:
 ```
 
 ---
+To override the progressive rendering toggle, use:
+
+```
+-progressive value
+```
+
+---
 To override the built-in exposure control (tone mapping) settings, one can use:
 
 ```
