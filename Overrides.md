@@ -57,13 +57,6 @@ To override the bucket size, one can use:
 However, it's usually not recommended to change bucket size since it's better automatically determined by the renderer for optimal performance.
 
 ---
-To enable/disable automatic bucket subdivision, use:
-
-```
--auto_bucket_subdiv on/off
-```
-
----
 To override the minimum and maximum number of AA samples, use:
 
 ```
@@ -75,6 +68,18 @@ To override the progressive rendering toggle, use:
 
 ```
 -progressive value
+```
+
+---
+To override the GI cache parameters, use one of the following lines:
+
+```
+-GI_cache_density value
+-GI_cache_passes value
+-GI_cache_radius value
+-GI_cache_points value
+-GI_cache_preview value
+-GI_cache_no_leak value
 ```
 
 ---
