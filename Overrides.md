@@ -64,6 +64,13 @@ To override the minimum and maximum number of AA samples, use:
 ```
 
 ---
+To override image filter, use:
+
+```
+-filter filter_name filter_width
+```
+
+---
 To override the progressive rendering toggle, use:
 
 ```
@@ -208,3 +215,16 @@ Operation|Control
 Orbit|Drag with left mouse button pressed
 Pan|Drag with middle mouse button pressed; or drag with left mouse button pressed, and **Ctrl** key hold
 Zoom|Scroll middle mouse wheel; or drag with left mouse button pressed, and **Shift** key hold
+
+---
+To render with spherical camera, use:
+
+```
+-lens spherical_camera stereo_on_off eye_distance
+```
+
+To render with cubemap camera, use:
+
+```
+-lens cubemap_camera stereo_on_off eye_distance
+```
