@@ -17,3 +17,4 @@ Elara uses a **right-handed** coordinate system, with **row-major** matrices. Fo
 - [Material](Material)
 - Standard Shaders
   - [eiStandard](eiStandard)
+- [Performance](Performance)
