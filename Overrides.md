@@ -186,6 +186,13 @@ To change the maximum files that can be opened concurrently by texture system, u
 ```
 
 ---
+By default, the texture cache uses current directory of the executable to store temporary page files. To change the directory, use:
+
+```
+-page_file_dir dir
+```
+
+---
 To parse the ESS file only, and ignore render commands, add:
 
 ```
