@@ -11,4 +11,4 @@ node "shaderB" "B"
 end
 ```
 
-Note: In OSL shader, a shader parameter must be declared with `output` keyword to be connected as input value for other shader nodes.
+> **Note** In OSL shader, a shader parameter must be declared with `output` keyword to be connected as input value for other shader nodes.
