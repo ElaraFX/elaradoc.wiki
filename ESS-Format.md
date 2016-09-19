@@ -12,6 +12,7 @@ This chapter introduces all necessary language elements used in ESS. These eleme
 - [Module Linking](Module-Linking)
 - [Node Editing](Node-Editing)
 - [Node Parameters](Node-Parameters)
+- [Parameter Linking](Parameter-Linking)
 - [Array Parameters](Array-Parameters)
 - [Primitive Variables](Primitive-Variables)
   - [Constant](Constant)
