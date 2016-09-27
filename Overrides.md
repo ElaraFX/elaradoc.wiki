@@ -138,13 +138,6 @@ To override the global display gamma, one can use:
 ```
 
 ---
-To ignore all render commands in the ESS file, one can use:
-
-```
--ignore_render
-```
-
----
 To add a shader search path to the renderer, one can use:
 
 ```
@@ -193,7 +186,7 @@ By default, the texture cache uses current directory of the executable to store 
 ```
 
 ---
-To parse the ESS file only, and ignore render commands, add:
+To parse the ESS file only, and ignore all render commands in the ESS file, add:
 
 ```
 -ignore_render
