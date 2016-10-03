@@ -36,17 +36,16 @@ ei_framebuffer_cache_init(
 	job->pass_id, 
 	&infoFrameBufferCache);
 
-eiInt bucket_width = ei_framebuffer_cache_get_width(&colorFrameBufferCache);
-eiInt bucket_height = ei_framebuffer_cache_get_height(&colorFrameBufferCache);
+const eiRect4i & fb_rect = colorFrameBufferCache.m_rect;
 
-for (eiInt j = 0; j < bucket_height; ++j)
+for (eiInt j = fb_rect.top; j < fb_rect.bottom; ++j)
 {
-	For (eiInt i = 0; i < bucket_width; ++i)
+for (eiInt i = fb_rect.left; i < fb_rect.right; ++i)
 	{
 		eiColor color;
 		ei_framebuffer_cache_get_final(&colorFrameBufferCache, i, j, &color);
 
-		// TODO: Update display at pixel location (job->left + i, job->top + j)
+		// TODO: Update display at pixel location (job->rect.left + (i - fb_rect.left), job->rect.top + (j - fb_rect.top))
 	}
 }
 
