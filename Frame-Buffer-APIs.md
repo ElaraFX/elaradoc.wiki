@@ -40,7 +40,7 @@ const eiRect4i & fb_rect = colorFrameBufferCache.m_rect;
 
 for (eiInt j = fb_rect.top; j < fb_rect.bottom; ++j)
 {
-for (eiInt i = fb_rect.left; i < fb_rect.right; ++i)
+    for (eiInt i = fb_rect.left; i < fb_rect.right; ++i)
 	{
 		eiColor color;
 		ei_framebuffer_cache_get_final(&colorFrameBufferCache, i, j, &color);
