@@ -54,3 +54,6 @@ ei_framebuffer_cache_exit(&infoFrameBufferCache);
 ```
 
 Note that the colors returned by `ei_framebuffer_cache_get_final` are of high dynamic range, which are not guaranteed to be within [0, 1]. If your application does not support high dynamic range data to be displayed, you should clamp/quantize the values on your own.
+
+`fb_rect` is the valid render region in the coordinates of current tile.
+`job->rect` is the rectangle of current tile in the coordinates of raster space (pixels).
