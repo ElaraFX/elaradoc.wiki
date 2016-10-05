@@ -64,6 +64,13 @@ To override the minimum and maximum number of AA samples, use:
 ```
 
 ---
+To override the number of indirect illumination samples, use:
+
+```
+-diffuse_samples value
+```
+
+---
 To override image filter, use:
 
 ```
