@@ -71,6 +71,34 @@ To override the number of indirect illumination samples, use:
 ```
 
 ---
+To override the number of SSS samples, use:
+
+```
+-sss_samples value
+```
+
+---
+To override the number of volume indirect samples, use:
+
+```
+-volume_indirect_samples value
+```
+
+---
+To override the bounce depth of indirect illumination, use:
+
+```
+-diffuse_depth value
+```
+
+---
+To override total bounce depth, use:
+
+```
+-sum_depth value
+```
+
+---
 To override image filter, use:
 
 ```
