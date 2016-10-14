@@ -58,3 +58,23 @@ license_server X.X.X.X
 ```
 
 `X.X.X.X` should be the IP address of the machine running license server.
+
+# Third-party Libraries
+
+Elara uses the the following open-source third-party libraries to support various important features. We appreciate all contributors of these great libraries very much.
+
+  - Boost 1.60.1
+  - zlib 1.2.8
+  - libjpeg 7.0
+  - libpng 1.6.22
+  - libtiff 4.0.6
+  - OpenEXR 2.2.0
+  - OpenImageIO 1.6.11
+  - OpenSubdiv 3.0.4
+  - GLFW 3.2.0
+  - LLVM 3.4.2
+  - OpenShadingLanguage 1.7.2
+  - TBB 4.3
+  - HDF5 1.10.0
+  - OpenVDB 3.2.0
+
