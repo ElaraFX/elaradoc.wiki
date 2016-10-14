@@ -147,7 +147,6 @@ the FAQ for more information on the distribution of modified source versions.
 
 --
 LEGAL ISSUES
-============
 
 In plain English:
 
@@ -224,7 +223,6 @@ We are required to state that
     CompuServe Incorporated."
 
 ACKNOWLEDGMENTS
-===============
 
 Thank to Juergen Bruder of the Georg-Cantor-Organization at the
 Martin-Luther-University Halle for providing me with a copy of the common
