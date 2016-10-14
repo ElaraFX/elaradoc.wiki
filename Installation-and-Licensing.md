@@ -59,9 +59,9 @@ license_server X.X.X.X
 
 `X.X.X.X` should be the IP address of the machine running license server.
 
-# Third-party Libraries
+## Third-party Libraries
 
-Elara uses the the following open-source third-party libraries to support various important features. We appreciate all contributors of these great libraries very much.
+Elara uses the the following **open-source** third-party libraries to support various important features. We appreciate all contributors of these great libraries very much.
 
   - Boost 1.60.1
   - zlib 1.2.8
