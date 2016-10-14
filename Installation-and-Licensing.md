@@ -61,7 +61,7 @@ license_server X.X.X.X
 
 ## Third-party Libraries
 
-Elara uses the the following open-source third-party libraries to support various important features. We **appreciate** all contributors of these great libraries very much.
+Elara uses the following open-source third-party libraries to support various important features. We **appreciate** all contributors of these great libraries very much.
 
   - Boost 1.60.1
   - zlib 1.2.8
