@@ -9,7 +9,7 @@ vector[] "name" <nkeys>
 	...
 ```
 
-<nkeys> should be an integer number which specify the number of animation keys, for static parameter without motion, this number should be 1. When this number is bigger than 1, the followed lines should also include equal number of data lines for each array element, see the example below:
+`nkeys` should be an integer number which specify the number of animation keys, for static parameter without motion, this number should be 1. When this number is bigger than 1, the followed lines should also include equal number of data lines for each array element, see the example below:
 
 ```
 vector[] "name" 2
