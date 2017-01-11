@@ -237,6 +237,13 @@ To view rendering with an OpenGL based window, add:
 Note that to make this feature work, an OpenGL display driver must be available on your system.
 
 ---
+To force render an ESS file which does not contain render command, add:
+
+```
+-render root_instgroup camera_inst options
+```
+
+---
 To run the rendering in interactive mode, add:
 
 ```
