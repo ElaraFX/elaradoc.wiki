@@ -9,7 +9,11 @@ index[] "face_indices"
 
 The `pos_list` is the position array of vertices used in the polygon object.
 
+- Triangle Mesh
+
 The `triangle_list` is the index array of triangles, each 3 indices in the array forms a triangle. Each index references a vertex in the position array, or an entry in one array of any other primitive variables of varying storage class.
+
+- General Polygon Mesh
 
 Elara also supports describing general polygons without holes directly. In that case, `triangle_list` should be replaced by two other arrays: `face_counts` and `face_indices`. Note that when `triangle_list` is defined, `face_counts` and `face_indices` will be ignored.
 
