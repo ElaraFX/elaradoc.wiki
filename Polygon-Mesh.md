@@ -27,6 +27,8 @@ Elara allows attaching any number of primitive variables to a polygon object. Wh
 
 For example, when users want to specify normal data for a polygon object, they should declare a primitive variable of varying storage class named "N". Elara can recognize a varying primitive variable named "N" as the shading normals. When such an array does not exist, Elara will automatically computes geometric normals for each triangle, and uses them as shading normals.
 
+### Multiple Normals
+
 In some 3D applications, a vertex can have multiple normals, users can specify which normal to be used for each triangle which shares this vertex. In Elara, face-varying primitive variables can be used to support this feature. Similarly, if one vertex has different UVs for different adjacent triangles, it can also be exported as face-varying primitive variables.
 
 ### Motion Blur
