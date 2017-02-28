@@ -44,6 +44,4 @@ namespace "MyNamespace1"
 end namespace
 ```
 
-You can reference any nodes by name directly within the namespace scope. When out of the namespace scope, to reference a node defined in that namespace, you should add `Namespace_name::` prefix to your node. For example, if a node named `MyNode1` is defined in `MyNamespace1', to reference it outside the scope of `MyNamespace1`, you should use `MyNamespace1::MyNode1` instead.
-
-
+You can reference any nodes by name directly within the namespace scope in which it's defined. When out of the namespace scope, to reference a node defined in the namespace scope, you should add `Namespace_name::` prefix to your node. For example, if a node named `MyNode1` is defined in `MyNamespace1`, to reference it outside the scope of `MyNamespace1`, you should use `MyNamespace1::MyNode1` instead.
