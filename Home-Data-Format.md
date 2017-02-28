@@ -11,4 +11,4 @@ ESS格式中的元素，主要是各类的节点。关于这些节点的功能�
 
 在您的设计软件/平台中，可能经常出现对某些静态家具模型的引用。为了支持快速的云渲染，您通常希望避免传输这些静态模型到云端的开销。Elara支持`parse2`命令在一个ESS文件中引用另一个ESS文件，类似于C语言中的`#include`预处理器。并且，Elara允许您使用相对路径引用另一个ESS文件，通过在Elara命令行中使用`-scene_searchpath`选项，您可以修改ESS的搜索路径，方便的将本地路径映射到云端的远程路径。
 
-关于`parse2`命令的用法，请看[这里](ESS-Commands#parser)。关于`-scene_searchpath`的用法，请看[这里](Overrides)。
+关于`parse2`命令的用法，请看[这里](ESS-Commands#parser)。`namespace`通常与`parse2`一同使用，请看[这里](ESS-Commands#namespace)。关于`-scene_searchpath`的用法，请看[这里](Overrides)。
