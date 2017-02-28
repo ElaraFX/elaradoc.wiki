@@ -34,3 +34,16 @@ This makes assembling a large scene with many small ESS files possible. For a mo
 
 > **Note** The parse2 means using the parser for ESS 2.0 format. Support for the legacy ESS 1.0 format is removed from current version of the SDK.
 
+### Namespace
+
+To avoid name conflicts when assembling different ESS files using `parse2' command, Elara supports defining namespace section as below:
+
+```
+namespace "MyNamespace1"
+# You can call parse2 here
+end namespace
+```
+
+You can reference any nodes by name directly within the namespace scope. When out of the namespace scope, to reference a node defined in that namespace, you should add `Namespace_name::` prefix to your node. For example, if a node named `MyNode1` is defined in `MyNamespace1', to reference it outside the scope of `MyNamespace1`, you should use `MyNamespace1::MyNode1` instead.
+
+
