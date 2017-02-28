@@ -36,7 +36,7 @@ This makes assembling a large scene with many small ESS files possible. For a mo
 
 ### Namespace
 
-To avoid name conflicts when assembling different ESS files using `parse2` command, Elara supports defining namespace section as below:
+To avoid name conflicts when assembling different ESS files using `parse2` command, Elara supports defining namespace scope as below:
 
 ```
 namespace "MyNamespace1"
