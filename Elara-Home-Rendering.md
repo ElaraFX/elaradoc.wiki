@@ -5,5 +5,5 @@ Elara渲染器的GI cache引擎被设计为特别适合用于渲染室内效果�
 - [数据格式](Home-Data-Format)
 - [渲染方案](Home-Render-Solution)
 - [渲染参数](Home-Render-Parameters)
-
+- [3ds Max场景导出](Home-3ds-Max-Export)
 
