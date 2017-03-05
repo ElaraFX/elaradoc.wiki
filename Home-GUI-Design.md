@@ -1,0 +1,1 @@
+![](https://github.com/ElaraFX/OpenElara/blob/master/home_api/UI_design.png)
