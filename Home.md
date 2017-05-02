@@ -9,3 +9,7 @@ For users who uses Elara GUI to render ESS scene files, please read:
 针对家装/室内效果图行业的用户集成Elara渲染器，请阅读：
 
 - [Elara Home Rendering](Elara-Home-Rendering)
+
+云渲染，请阅读：
+
+- [Elara Web Render](Elara-Web-Render)
