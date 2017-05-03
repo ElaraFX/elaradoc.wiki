@@ -244,6 +244,13 @@ To force render an ESS file which does not contain render command, add:
 ```
 
 ---
+To display a certain AOV by name, add:
+
+```
+-aov aov_name
+```
+
+---
 To run the rendering in interactive mode, add:
 
 ```
