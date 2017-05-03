@@ -250,6 +250,8 @@ To display a certain AOV by name, add:
 -aov aov_name
 ```
 
+This can be used together with `-output` override to create and display new AOV.
+
 ---
 To run the rendering in interactive mode, add:
 
