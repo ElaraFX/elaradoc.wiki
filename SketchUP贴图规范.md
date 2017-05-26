@@ -2,16 +2,27 @@
 种类_子类_数字
 
 marble
+
 wood
+
 coating
+
 cloth
+
 glass
+
 ceramic
+
 metal
+
 plastic
+
 light
+
 fur
+
 paper
+
 mirror
 
 例如
