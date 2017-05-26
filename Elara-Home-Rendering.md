@@ -9,3 +9,6 @@ Elara渲染器的GI cache引擎被设计为特别适合用于渲染室内效果�
 - [界面设计](Home-GUI-Design)
 - [ElaraHomeAPI EH_display_callback回调的像素格式数据](Display-Callback-Pixel-Format)
 - [如果场景中出现多个方向光的情况](如果场景中出现多个方向光的情况)
+- [SketchUP贴图规范](SketchUP贴图规范)
+
+
