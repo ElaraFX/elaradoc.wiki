@@ -1,29 +1,29 @@
 
 # 种类_子类_数字
 
-marble
+marble(大理石)
 
-wood
+wood(木头)
 
-coating
+coating(墙漆)
 
-cloth
+cloth(布料)
 
-glass
+glass(玻璃)
 
-ceramic
+ceramic(陶瓷)
 
-metal
+metal(金属)
 
-plastic
+plastic(塑料)
 
-light
+light(灯光)
 
-fur
+fur(皮革)
 
-paper
+paper(纸)
 
-mirror
+mirror(镜面)
 
 # 例如
 
