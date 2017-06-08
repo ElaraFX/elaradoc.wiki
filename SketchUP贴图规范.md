@@ -20,7 +20,7 @@ metal(金属)
 
 plastic(塑料)
 
-light(灯光)
+other(灯光)
 
 fur(皮革)
 
