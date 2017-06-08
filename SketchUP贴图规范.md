@@ -20,7 +20,7 @@ metal(金属)
 
 plastic(塑料)
 
-other(灯光)
+other(其他， 用于灯罩， 或窗纱这种特殊材质)
 
 fur(皮革)
 
