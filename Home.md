@@ -10,6 +10,6 @@ For users who uses Elara GUI to render ESS scene files, please read:
 
 - [Elara Home Rendering](Elara-Home-Rendering)
 
-云渲染，请阅读：
+针对基于ElaraCloud的云渲染，请阅读：
 
 - [Elara Web Render](Elara-Web-Render)
