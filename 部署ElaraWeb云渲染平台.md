@@ -43,7 +43,9 @@ db.admins.insert({userid: "test", password: "123456"})
 
 - 4.启动Web
 
-运行`node_manager_on_cloud_start.bat`批处理文件。
+先设置`node_manager_on_cloud_start.bat`脚本里面`--dbpath`指向的目录，就是上面设置的Mongodb存储数据的目录
+
+然后运行`node_manager_on_cloud_start.bat`批处理文件就可以成功启动服务器了。
 
 
 - ### 部署RenderServer
