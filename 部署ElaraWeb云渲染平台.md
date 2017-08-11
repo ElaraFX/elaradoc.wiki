@@ -12,7 +12,7 @@
 
 - 2.解压ElaraWeb的包
 
-解压后进入`NodeManager`目录，然后依次执行下面命令：
+解压后用控制台进入`NodeManager`目录，然后依次执行下面命令：
 
 ```
 npm install --registry https://registry.npm.taobao.org
