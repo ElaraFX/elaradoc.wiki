@@ -24,7 +24,7 @@ bower install
 接着新建一个用来存储Mongodb的文件目录，比如 d:\elaraweb_data，打开控制台，输入:
 
 ```
-mongod --dbpath=D:\elaraweb_data
+mongod --dbpath=D:\elaraweb_data (必须有这个目录，不然会出错)
 ```
 保留这个控制台窗口，再新建一个控制台窗口，输入:
 
