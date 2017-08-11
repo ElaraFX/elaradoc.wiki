@@ -26,7 +26,7 @@ bower install
 ```
 mongod --dbpath=D:\elaraweb_data (必须有这个目录，不然会出错)
 ```
-保留这个控制台窗口，再新建一个控制台窗口，输入:
+下一步写入登陆账号信息，保留这个控制台窗口，再新建一个控制台窗口，输入:
 
 ```
 mongo
@@ -34,7 +34,7 @@ use User
 db.createCollection("admins")
 db.admins.insert({userid: "test", password: "123456"})
 ```
-写入登陆账号信息
+
 
 - 3.设置渲染服务器ip/域名
 
