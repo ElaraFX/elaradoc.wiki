@@ -1,16 +1,18 @@
-- ### 部署Nodejs web平台
+ElaraWeb云渲染平台分为两个部分，一个是基于web端的渲染节点管理的服务器(node_manager_build压缩包里面)，另外一个是渲染服务器(render_server压缩包里面)
+
+- ### 部署基于Nodejs的云渲染web平台
 
 - 1.安装必要的运行环境
 
 ```
 1.Git win x64
-2.Mongodb win x64
+2.mongodb win x64
 3.node (http://www.nodejs.org/)
 
 安装完之后都需要将git的bin目录和mongodb的bin目录加入到windows的环境变量里面
 ```
 
-- 2.解压ElaraWeb的包
+- 2.解压ElaraWeb(node_manager_build)的包
 
 解压后用控制台进入`NodeManager`目录，然后依次执行下面命令：
 
@@ -21,7 +23,7 @@ cd public
 bower install
 ```
 
-接着新建一个用来存储Mongodb的文件目录，比如 d:\elaraweb_data，打开控制台，输入:
+接着新建一个用来存储mongodb的文件目录，比如 d:\elaraweb_data，打开控制台，输入:
 
 ```
 mongod --dbpath=D:\elaraweb_data (必须有这个目录，不然会出错)
