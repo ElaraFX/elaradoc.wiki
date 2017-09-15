@@ -6,17 +6,18 @@ Elara支持多种渲染参数，用于控制渲染时间与渲染质量之间的
 
 ```
 min_samples -3
-max_samples 16
+max_samples 1
 diffuse_samples 8
 sss_samples 16
 volume_indirect_samples 8
 light_cutoff 0.01
 random_lights 16
 GI_cache_density 1.0
-GI_cache_passes 20
-GI_cache_radius 100
-GI_cache_points 10
-GI_cache_preview on
+GI_cache_passes 30
+GI_cache_radius 0
+GI_cache_screen_scale 1.0
+GI_cache_points 5
+GI_cache_preview "accurate"
 caustic off
 filter "gaussian"
 filter_size 3.0
@@ -29,16 +30,17 @@ sum_depth 10
 ```
 min_samples -3
 max_samples 16
-diffuse_samples 16
-sss_samples 64
+diffuse_samples 8
+sss_samples 16
 volume_indirect_samples 8
 light_cutoff 0.01
 random_lights 16
 GI_cache_density 1.0
-GI_cache_passes 50
-GI_cache_radius 30
+GI_cache_passes 100
+GI_cache_radius 0
+GI_cache_screen_scale 1.0
 GI_cache_points 5
-GI_cache_preview off
+GI_cache_preview "accurate"
 caustic off
 filter "gaussian"
 filter_size 3.0
@@ -50,17 +52,18 @@ sum_depth 10
 
 ```
 min_samples -3
-max_samples 64
-diffuse_samples 64
-sss_samples 64
+max_samples 49
+diffuse_samples 8
+sss_samples 16
 volume_indirect_samples 8
 light_cutoff 0.01
 random_lights 16
 GI_cache_density 1.0
-GI_cache_passes 100
-GI_cache_radius 30
+GI_cache_passes 150
+GI_cache_radius 0
+GI_cache_screen_scale 1.0
 GI_cache_points 5
-GI_cache_preview off
+GI_cache_preview "accurate"
 caustic off
 filter "gaussian"
 filter_size 3.0
