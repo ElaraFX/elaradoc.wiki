@@ -34,7 +34,7 @@ The `lens_shader` parameter should reference a camera node written in C++. This 
 
 ![](camera_attributes.png)
 
-The meanings of `focal`, ``aperture`, and `aspect` parameters are illustrated in the image above. The `focal` parameter is the distance from camera origin to projection plane in camera space. The `aperture` parameter is the width of projection plane in camera space. The `aspect` parameter is the result of aperture width divided by aperture height in camera space.
+The meanings of `focal`, `aperture`, and `aspect` parameters are illustrated in the image above. The `focal` parameter is the distance from camera origin to projection plane in camera space. The `aperture` parameter is the width of projection plane in camera space. The `aspect` parameter is the result of aperture width divided by aperture height in camera space.
 
 The `res_x` and `res_y` parameters are the resolution of rendered image along horizontal axis and vertical axis respectively.
 
