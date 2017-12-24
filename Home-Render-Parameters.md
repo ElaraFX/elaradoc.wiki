@@ -6,14 +6,14 @@ Elara支持多种渲染参数，用于控制渲染时间与渲染质量之间的
 
 ```
 min_samples -3
-max_samples 1
-diffuse_samples 8
+max_samples 4
+diffuse_samples 4
 sss_samples 16
 volume_indirect_samples 8
 light_cutoff 0.01
 random_lights 16
-GI_cache_density 1.0
-GI_cache_passes 30
+GI_cache_density 0.5
+GI_cache_passes 50
 GI_cache_radius 0
 GI_cache_screen_scale 1.0
 GI_cache_points 5
@@ -21,7 +21,7 @@ GI_cache_preview "accurate"
 caustic off
 filter "gaussian"
 filter_size 3.0
-diffuse_depth 5
+diffuse_depth 3
 sum_depth 10
 ```
 
@@ -30,7 +30,7 @@ sum_depth 10
 ```
 min_samples -3
 max_samples 16
-diffuse_samples 8
+diffuse_samples 4
 sss_samples 16
 volume_indirect_samples 8
 light_cutoff 0.01
@@ -52,7 +52,7 @@ sum_depth 10
 
 ```
 min_samples -3
-max_samples 49
+max_samples 36
 diffuse_samples 8
 sss_samples 16
 volume_indirect_samples 8
