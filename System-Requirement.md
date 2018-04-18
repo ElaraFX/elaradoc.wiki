@@ -11,4 +11,4 @@ Only combinations of the following specified hardware and software platforms are
 - Windows 8 (64-bit only)
 - Windows 10 (64-bit only)
 
-# Warning: Elara Renderer does NOT support any visualization software or containers, our products are only expected to run legally on real machines.
+**Warning**: Elara Renderer does **NOT** support any visualization software or containers, our products are only expected to run legally on real machines.
