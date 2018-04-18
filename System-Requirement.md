@@ -1,4 +1,4 @@
-Only combinations of the following specified hardware and software platforms are officially supported by Elara Renderer. Other systems may be able to run Elara normally, but they are untested and prone to any potential errors or performance issues. We do **NOT** provide technical consulting, support or bug fixing for these non-officially supported systems.
+Only combinations of the following specified hardware and software platforms are officially supported by Elara Renderer. Other systems may be able to run Elara, but they are untested and prone to any potential errors or performance issues. We do **NOT** provide technical consulting, support or bug fixing for these non-officially supported systems.
 
 ### Supported Hardware Platforms
 
