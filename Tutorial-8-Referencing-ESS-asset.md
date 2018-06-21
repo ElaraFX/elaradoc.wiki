@@ -1,4 +1,4 @@
-In this tutorial, the file `asset01.ess` is the asset ESS exported using Elara for 3ds Max.
+In this tutorial, the file `asset01.ess` is the asset ESS exported using Elara for 3ds Max (Note that it's important to avoid exporting the default lights of 3ds Max, you should always select objects and enable `Export Selected`, see [here](http://rendease.com/blog/?p=409) for details)
 
 The file `master.ess` is the master ESS which references the `asset01.ess`.
 
