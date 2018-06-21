@@ -38,4 +38,4 @@ The rendered image is as follow:
 
 ![](referencing_ess_asset.png)
 
-The asset (desk) is put into the master scene.
+The asset (desk) is placed into the master scene.
