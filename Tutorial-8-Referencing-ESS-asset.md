@@ -10,7 +10,7 @@ namespace "asset01"
 end namespace
 ```
 
-It's important to put an `on` at the end of `parse2` command to ignore rendering the asset ESS (otherwise Elara will render it immediately during parsing)
+It's important to set an `on` at the end of `parse2` command to ignore rendering the asset ESS (otherwise Elara will render it immediately during parsing)
 
 Then, we instantiate the asset using a new instance:
 
@@ -22,7 +22,7 @@ node "instance" "asset01_inst"
 end
 ```
 
-Here we can append a new transformation to the model.
+Here we can append a new transformation to the model. Also note that we use `::` to reference nodes within namespace.
 
 Finally, we collect the asset's instance into our scene root:
 
@@ -37,3 +37,5 @@ end
 The rendered image is as follow:
 
 ![](referencing_ess_asset.png)
+
+The asset (desk) is put into the master scene.
