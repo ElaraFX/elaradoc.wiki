@@ -1,4 +1,4 @@
-In this tutorial, the file `asset01.ess` is the asset ESS exported using Elara for 3ds Max (Note that it's important to avoid exporting the default lights of 3ds Max, you should always select objects and enable `Export Selected`, see [here](http://rendease.com/blog/?p=409) for details)
+In this tutorial, the file `asset01.ess` is the asset ESS exported using Elara for 3ds Max (Note that it's **IMPORTANT** to avoid exporting the default lights of 3ds Max, you should always select objects and enable `Export Selected`, see [here](http://rendease.com/blog/?p=409) for details)
 
 The file `master.ess` is the master ESS which references the `asset01.ess`.
 
@@ -10,7 +10,7 @@ namespace "asset01"
 end namespace
 ```
 
-It's important to set an `on` at the end of `parse2` command to ignore rendering the asset ESS (otherwise Elara will render it immediately during parsing)
+It's **IMPORTANT** to set an `on` at the end of `parse2` command to ignore rendering the asset ESS (otherwise Elara will render it immediately during parsing)
 
 Then, we instantiate the asset using a new instance:
 
