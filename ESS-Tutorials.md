@@ -9,4 +9,4 @@ In this section, we will go through some basic tutorials on using ESS format. Th
 - [Tutorial 5: Defining per-face colors](Tutorial-5-Defining-per-face-colors)
 - [Tutorial 6: Defining face-varying colors](Tutorial-6-Defining-face-varying-colors)
 - [Tutorial 7: Rendering subdivision surfaces](Tutorial-7-Rendering-subdivision-surfaces)
-- [Tutorial 8: Referencing ESS asset](Tutorial 8: Referencing ESS asset)
+- [Tutorial 8: Referencing ESS asset](Tutorial-8-Referencing-ESS-asset)
