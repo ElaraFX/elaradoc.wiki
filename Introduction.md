@@ -29,7 +29,7 @@ Elara supports a minimum but useful set of geometric primitive types: polygon me
 
 Elara also has built-in support for direct rendering of [OpenVDB](https://github.com/ElaraFX/openvdb) (VDB) files. Thanks to the well-designed data structures of VDB, Elara can perform very efficient traversal of sparse VDB grids, where empty space does not consume ray marching steps. Besides, Elara allows users to read arbitrary grids from the VDB file being rendered by OSL texture calls.
 
-Elara has its own scene description file format named Elara Scene Script (ESS). ESS is a plain text file which is human-readable and quite easy to learn. Elara has a command line tool to render ESS for display or into image files directly. With this tool, one can use ESS as the data exchange format for network rendering. ESS format also supports compacting array data using Base64 encoding scheme.
+Elara has its own scene description file format named Elara Scene Script (ESS). ESS is a plain text file which is human-readable and quite easy to learn. Elara has a command line tool to render ESS for display or into image files directly. With this tool, one can use ESS as the data exchange format for network rendering. ESS format also supports compacting array data using Base85 encoding scheme.
 
 Elara is built on top of a powerful procedural generation architecture. All data items are loaded/generated on-demand, and all data generations are fully multi-threaded. Users can write their own procedurals to define a sub-scene, and Elara will only expand the sub-scene when it’s really necessary (the pre-defined bounding box of the procedural node is hit by a ray). Procedurals can generate sub-scenes containing procedurals recursively, which makes it easier to reuse scene assets.
 
