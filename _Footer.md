@@ -1,1 +1,1 @@
-Copyright 2013-2016 Rendease Co., Ltd. All Rights Reserved.
+Copyright 2013-2020 Rendease Co., Ltd. All Rights Reserved.
