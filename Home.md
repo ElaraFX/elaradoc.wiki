@@ -13,7 +13,3 @@ For users who uses Elara GUI to render ESS scene files, please read:
 针对基于ElaraCloud的云渲染，请阅读：
 
 - [Elara Web Render](Elara-Web-Render)
-
-针对Elara for 3ds Max的相关教程，请阅读：
-
-- [Elara for 3ds Max Tutorials](Elara-Max-Tutorials)
