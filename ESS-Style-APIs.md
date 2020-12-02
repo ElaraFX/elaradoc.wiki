@@ -10,5 +10,5 @@ It's a direct translation of the ESS sample:
 
 [ESS Tutorial 7: Rendering Subdivision Surfaces](https://github.com/ElaraFX/elaradoc/tree/master/ESS_tutorials/tutorial_7_rendering_subdivision_surfaces)
 
-[ESS Tutorial 7: Rendering a Box](https://github.com/ElaraFX/elaradoc/tree/master/ESS_tutorials/tutorial_1_rendering_a_box)
+[ESS Tutorial 1: Rendering a Box](https://github.com/ElaraFX/elaradoc/tree/master/ESS_tutorials/tutorial_1_rendering_a_box)
 
