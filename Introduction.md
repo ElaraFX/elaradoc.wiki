@@ -10,7 +10,7 @@ Engine|Solution Type|Volume Rendering Support|Hardware Requirements
 ---|---|---|---
 Hybrid Path Tracer|Unbiased|Yes|CPU
 GI Cache|Biased|Yes|CPU
-GPU Path Tracer|Unbiased|No|OpenCL 1.2 compatible GPU
+GPU Path Tracer|Unbiased|No|CUDA 11.5 compatible GPU
 
 Each engine has its advantages for certain applications. The first three engines (Path Tracer, Bidirectional Path Tracer, and Hybrid Path Tracer) use path tracing algorithms, which always converge to an unbiased solution for both direct illumination and indirect illumination. The fourth engine (GI Cache) is built on top of Hybrid Path Tracer, but it dramatically improves the rendering performance for interior scenes by caching and re-using irradiances over a sparse set of points. GI Cache provides a biased solution, but it’s often ten times faster than those unbiased engines for typical interior scenes.
 
